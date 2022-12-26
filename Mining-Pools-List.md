@@ -7,8 +7,8 @@ username: <WALLET ADDRESS>
 password: c=FEC  
 
 ### [Lucky Dog Pool](https://luckydogpool.com/) 
-Fees: 1.00% (share), 1.00% (solo)
-stratum+tcp://luckydogpool.com:xxxx
+Fees: 1.00% (share), 1.00% (solo)  
+stratum+tcp://luckydogpool.com:xxxx  
 username: <WALLET ADDRESS>  
 password: c=FEC  
 
