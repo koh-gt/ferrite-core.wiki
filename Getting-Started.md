@@ -9,7 +9,25 @@ Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/
 Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/ferrite-1.2.2-win64-setup.exe) [32-bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/ferrite-1.2.2-win32-setup.exe)
 
 # Installation
-Quick install -> skip to Step 5
+This is a quick overview on how to setup and install Ferrite Core on your Windows machine.
+Quick install -> skip to Step 3
 
 ## Step 1
+Open the installer and you will be greeted by the setup prompt. Ensure that you have chosen the correct version.
 ![setup pg 1](https://user-images.githubusercontent.com/101822992/209576552-735b5441-20dc-49e9-afe0-c167da6ee8f4.PNG)
+Click next to continue.
+In this page you can configure where you would like to install Ferrite Core. 
+![setup pg 2](https://user-images.githubusercontent.com/101822992/209577008-0bd97414-f34f-41c9-9355-a2433cc114c8.PNG)
+The default path where ferrite-qt (the GUI wallet) will be stored is C:\Program Files\Ferrite
+You can change this destination folder to another location or another drive.
+On the next page you can choose whether to create a Start Menu shortcut. Proceed with installation.
+
+## Step 2
+Go to C:\Program Files\Ferrite or your custom destination folder and create a shortcut for ferrite-qt.exe. You can put this shortcut on your desktop for convenient access or pin ferrite-qt to your taskbar.
+
+## Step 3
+Run ferrite-qt.exe
+If this is the first time you have ran Ferrite on your computer, you might encounter this prompt.
+![1](https://user-images.githubusercontent.com/101822992/209577647-bc9437c9-5b2b-472f-8376-5398298319ff.PNG)
+
+
