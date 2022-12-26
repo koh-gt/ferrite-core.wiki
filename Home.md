@@ -2,6 +2,7 @@ Welcome to the ferrite-core wiki!
 
 An installation guide is available [here](https://github.com/koh-gt/ferrite-core/wiki/Getting-Started).
 
+
 Ferrite coin is intended to be an easily accessible cryptocurrency.
 
 <placeholder text>
