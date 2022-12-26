@@ -1,5 +1,4 @@
-## To download Ferrite Core wallet (with GUI, or Graphical User Interface),
-you can download from the links below.
+## To download Ferrite Core wallet (with GUI, or Graphical User Interface), you can download from the links below.
 
 ## Version 1.2.2 (latest as of 27 Dec 2022)
 ### Quick installer (Qt wallet only): 
