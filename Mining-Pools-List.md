@@ -4,7 +4,7 @@ mining pools list
 Fees: 0.45% (share), 1.00% (solo)
 stratum+tcp://spools.online:3485
 username: <WALLET ADDRESS>
-password: c=ANTS
+password: c=FEC
 
 ### [Lucky Dog Pool]()
 Fees:
