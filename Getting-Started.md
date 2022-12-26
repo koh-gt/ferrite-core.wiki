@@ -15,9 +15,11 @@ Quick install -> skip to Step 3
 ## Step 1
 Open the installer and you will be greeted by the setup prompt. Ensure that you have chosen the correct version.
 ![setup pg 1](https://user-images.githubusercontent.com/101822992/209576552-735b5441-20dc-49e9-afe0-c167da6ee8f4.PNG)
+
 Click next to continue.
 In this page you can configure where you would like to install Ferrite Core.  
 ![setup pg 2](https://user-images.githubusercontent.com/101822992/209577008-0bd97414-f34f-41c9-9355-a2433cc114c8.PNG)  
+
 The default path where ferrite-qt (the GUI wallet) will be stored is C:\Program Files\Ferrite
 You can change this destination folder to another location or another drive.
 On the next page you can choose whether to create a Start Menu shortcut. Proceed with installation.
