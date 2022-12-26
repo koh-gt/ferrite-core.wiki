@@ -9,6 +9,7 @@ Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/
 Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/ferrite-1.2.2-win64-setup.exe) [32-bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/ferrite-1.2.2-win32-setup.exe)
 
 # Installation
-## Quick install -> skip to Step 5
+Quick install -> skip to Step 5
+
 ## Step 1
 ![setup pg 1](https://user-images.githubusercontent.com/101822992/209576552-735b5441-20dc-49e9-afe0-c167da6ee8f4.PNG)
