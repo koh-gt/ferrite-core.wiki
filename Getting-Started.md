@@ -65,9 +65,9 @@ When the blockchain is fully synchronised the bottom right of the Ferrite Core G
 
 ## Conclusion
 Congratulations, you have successfully installed Ferrite Core and synchronised your nodes, which means you are now ready to:
-### Receive coins
-### Send coins
-### Mine coins 
+### [Receiving coins](https://github.com/koh-gt/ferrite-core/wiki/Transaction-operations#receiving-coins)
+### [Sending coins](https://github.com/koh-gt/ferrite-core/wiki/Transaction-operations#sending-coins)
+### [Mining coins](https://github.com/koh-gt/ferrite-core/wiki/Transaction-operations#mining-coins) 
 
 
 
