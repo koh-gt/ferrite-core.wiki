@@ -32,6 +32,17 @@ Go to C:\Program Files\Ferrite or your custom destination folder and create a sh
 ## Step 3
 Run ferrite-qt.exe
 If this is the first time you have ran Ferrite on your computer, you might encounter this prompt.
+
 ![1](https://user-images.githubusercontent.com/101822992/209577647-bc9437c9-5b2b-472f-8376-5398298319ff.PNG)
+
+Ferrite Core is a full node, and downloading the entire blockchain is necessary. As of 27 Dec 2022, the Ferrite blockchain is about 100 MB. The blockchain records every single transaction that has occured. It is recommended that you have at least 2-4 GB of free storage space.
+You can use the default data directory at %appdata%/Ferrite or you can specify a custom data directory. 
+
+You will notice these two windows.
+![2](https://user-images.githubusercontent.com/101822992/209578133-5583ff90-d882-4e0f-9940-a13009311abf.PNG) ![3 syncing](https://user-images.githubusercontent.com/101822992/209578141-799a545a-4035-4634-af16-f450d9817488.PNG)
+
+
+
+
 
 
