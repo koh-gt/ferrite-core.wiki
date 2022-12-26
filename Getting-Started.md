@@ -51,7 +51,7 @@ You will also see that Ferrite Core is synchronising headers. Please be patient 
 
 When headers are fully synchronised, the blocks will be downloaded. Depending on the speed of your internet connection, this can take anywhere from 5 minutes to 1 hour as of 27 Dec 2022 (block height 27804). In the meanwhile, you can hide the prompt by clicking the hide button near the bottom-right corner. To make the prompt reappear you can click on the progress bar.
 
-Step 5 - wait for synchronisation
+## Step 5 - wait for synchronisation
 
 ![3b syncing](https://user-images.githubusercontent.com/101822992/209578554-9e439f3d-da40-49d9-b7fa-34daa77f0951.PNG)
 
