@@ -63,10 +63,11 @@ When the blockchain is fully synchronised the bottom right of the Ferrite Core G
 
 ![4 sync](https://user-images.githubusercontent.com/101822992/209578920-d785b932-45d0-46e0-883e-40f4d0ce728f.PNG)
 
+## Conclusion
 Congratulations, you have successfully installed Ferrite Core and synchronised your nodes, which means you are now ready to:
-Receive coins
-Send coins
-Mine coins 
+### Receive coins
+### Send coins
+### Mine coins 
 
 
 
