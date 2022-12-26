@@ -10,9 +10,11 @@ Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.2/
 
 # Installation
 This is a quick overview on how to setup and install Ferrite Core on your Windows machine.
+
+## Full installation
 Quick install -> skip to Step 3
 
-## Step 1 - installation path
+### Step 1 - installation path
 Open the installer and you will be greeted by the setup prompt. Ensure that you have chosen the correct version.
 
 ![setup pg 1](https://user-images.githubusercontent.com/101822992/209576552-735b5441-20dc-49e9-afe0-c167da6ee8f4.PNG)
@@ -26,10 +28,12 @@ The default path where ferrite-qt (the GUI wallet) will be stored is C:\Program 
 You can change this destination folder to another location or another drive.
 On the next page you can choose whether to create a Start Menu shortcut. Proceed with installation.
 
-## Step 2 - shortcut
+### Step 2 - shortcut
 Go to C:\Program Files\Ferrite or your custom destination folder and create a shortcut for ferrite-qt.exe. You can put this shortcut on your desktop for convenient access or pin ferrite-qt to your taskbar.
 
-## Step 3 - blockchain store path
+## Quick installation
+
+### Step 3 - blockchain store path
 Run ferrite-qt.exe
 If this is the first time you have ran Ferrite on your computer, you might encounter this prompt.
 
@@ -38,7 +42,7 @@ If this is the first time you have ran Ferrite on your computer, you might encou
 Ferrite Core is a full node, and downloading the entire blockchain is necessary. As of 27 Dec 2022, the Ferrite blockchain is about 100 MB. The blockchain records every single transaction that has occured. It is recommended that you have at least 2-4 GB of free storage space.
 You can use the default data directory at %appdata%/Ferrite or you can specify a custom data directory. 
 
-## Step 4 - synchronising blocks
+### Step 4 - synchronising blocks
 Click the OK button to start the synchronisation process
 You will notice this window.
 
@@ -51,7 +55,7 @@ You will also see that Ferrite Core is synchronising headers. Please be patient 
 
 When headers are fully synchronised, the blocks will be downloaded. Depending on the speed of your internet connection, this can take anywhere from 5 minutes to 1 hour as of 27 Dec 2022 (block height 27804). In the meanwhile, you can hide the prompt by clicking the hide button near the bottom-right corner. To make the prompt reappear you can click on the progress bar.
 
-## Step 5 - wait for synchronisation
+### Step 5 - wait for synchronisation
 
 ![3b syncing](https://user-images.githubusercontent.com/101822992/209578554-9e439f3d-da40-49d9-b7fa-34daa77f0951.PNG)
 
