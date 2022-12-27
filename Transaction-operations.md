@@ -26,8 +26,21 @@ If you have entered data into the form previously, they will appear inside the p
 
 ![request 2](https://user-images.githubusercontent.com/101822992/209720075-8542a8b3-8376-43c1-8b79-90a8a2ce552d.PNG)
 
-As observed, since the URI now carries more data such as the amount, label and message, in addition to the coin name and the wallet address, the QR code that encodes this URI string data is noticeably more complex. 
-These data will not be visible to the sender unless the generated QR code is scanned or the URI code is sent. If only the wallet address is sent, no such additional information will be visible by the sender.
+> As observed, since the URI now carries more data such as the amount, label and message, in addition to the coin name and the wallet address, the QR code that encodes this URI string data is noticeably more complex. 
+> These data will not be visible to the sender unless the generated QR code is scanned or the URI code is sent. If only the wallet address is sent, no such additional information will be visible by the sender.
+
+For this guide we will be only using the wallet address, so you can copy the address by clicking the copy address button or highlighting and copying the address manually. 
+
+![request copy](https://user-images.githubusercontent.com/101822992/209720520-9aeb2d19-3e48-4c68-b452-2b81ff341afe.PNG)
+
+If you have closed the dialog box, you can reopen and show the QR code and address by double clicking an entry of the requested payments history.
+
+![receive open](https://user-images.githubusercontent.com/101822992/209720964-333e66e4-fb69-4842-8490-905477c957a3.PNG)
+
+It is more secure to not reuse the same receiving address for each transaction.
+> This copied wallet address starting with F is your **public key**. This is safe to share around. 
+> Your private key which starts with R is what gives you access to your coins linked to the wallet address. Keep this secret, or you will lose your coins. Do not enter your private keys anywhere on the internet.
+
 
 
 
