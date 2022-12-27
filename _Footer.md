@@ -1,1 +1,1 @@
-a
+Thank you pool owners for listing ferrite on your stratum servers. Your support is greatly appreciated.
