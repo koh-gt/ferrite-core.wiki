@@ -1,6 +1,8 @@
 In this page we will discuss the basic operations generally used in cryptocurrency.
 
 # Receiving coins
+
+### Receive tab
 By now, your Ferrite Core wallet should have synchronised fully. To receive coins, you will need an wallet address.
 Click the receive button as highlighted in the red rectangle below.
 
