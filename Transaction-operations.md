@@ -8,6 +8,7 @@ Click the receive button as highlighted in the red rectangle below.
 
 ![receive go-to](https://user-images.githubusercontent.com/101822992/209718417-c6b8fdea-cad6-4e12-b14a-408cae0e5ac6.PNG)
 
+### Generate wallet address
 You will see a new panel. where you can append a label, set a request amount, or leave a message. 
 It is not necessary to fill data into the form to generate a wallet address. 
 
@@ -31,6 +32,7 @@ If you have entered data into the form previously, they will appear inside the p
 > As observed, since the URI now carries more data such as the amount, label and message, in addition to the coin name and the wallet address, the QR code that encodes this URI string data is noticeably more complex. 
 > These data will not be visible to the sender unless the generated QR code is scanned or the URI code is sent. If only the wallet address is sent, no such additional information will be visible by the sender.
 
+### Share your wallet address
 For this guide we will be only using the wallet address, so you can copy the address by clicking the copy address button or highlighting and copying the address manually. 
 
 ![request copy](https://user-images.githubusercontent.com/101822992/209720520-9aeb2d19-3e48-4c68-b452-2b81ff341afe.PNG)
@@ -43,13 +45,10 @@ It is more secure to not reuse the same receiving address for each transaction.
 > This copied wallet address starting with F is your **public key**. This is safe to share around. 
 > Your private key which starts with R is what gives you access to your coins linked to the wallet address. Keep this secret, or you will lose your coins. Do not enter your private keys anywhere on the internet.
 
+This wallet address can then be used to receive Ferrite coins from other people, or for receiving mining rewards.
+If you are the first 50 people to have newly joined the Ferrite Core [Telegram group](t.me/ferrite_core), you can receive up to 𝔽 500 by sending your wallet address to @kohgt (nikolett) for free - [human faucet payout].
 
-
-
-
-
-
-
+This wallet address can be used to transfer coins. For more information on how to send ferrite coins, read on to the next part.
 
 # Sending coins
 
