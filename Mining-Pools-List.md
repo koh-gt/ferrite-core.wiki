@@ -1,5 +1,5 @@
 ### [Lucky Dog Pool](https://luckydogpool.com/)
-Fees: 0.45% (share), 1.00% (solo)  
+Fees: 1.00%
 stratum+tcp://luckydogpool.com:7061  
 username: YOUR_WALLET_ADDRESS_HERE 
 password: c=FEC   
