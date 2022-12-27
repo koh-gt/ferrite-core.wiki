@@ -11,7 +11,7 @@ stratum+tcp://spools.online:3485
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
 
-### [Mining Coins](mining-coins.com)  
+### [Mining Coins](http://www.mining-coins.com)  
 Fees: 25% - 50% (!!)  
 stratum+tcp://161.97.83.204:3181  
 username: YOUR_WALLET_ADDRESS_HERE  
