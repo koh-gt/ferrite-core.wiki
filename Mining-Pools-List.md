@@ -1,3 +1,5 @@
+## Thank you pool owners for listing ferrite on your stratum servers. Your support is greatly appreciated.
+
 ### [Lucky Dog Pool](https://luckydogpool.com/)
 Fees: 1.00%  
 stratum+tcp://luckydogpool.com:7061   
@@ -16,5 +18,3 @@ Fees: 25% - 50% (!!)
 stratum+tcp://161.97.83.204:3181  
 username: YOUR_WALLET_ADDRESS_HERE  
 password: x  
-
-Thank you pool owners for listing ferrite on your stratum servers. Your support is greatly appreciated.
