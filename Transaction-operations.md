@@ -46,10 +46,14 @@ It is more secure to not reuse the same receiving address for each transaction.
 > Your private key which starts with R is what gives you access to your coins linked to the wallet address. Keep this secret, or you will lose your coins. Do not enter your private keys anywhere on the internet.
 
 This wallet address can then be used to receive Ferrite coins from other people, or for receiving mining rewards.
-If you are the first 50 people to have newly joined the Ferrite Core [Telegram group](t.me/ferrite_core), you can receive up to 𝔽 500 by sending your wallet address to @kohgt (nikolett) for free - [human faucet payout].
+> If you are the first 50 people to have newly joined the Ferrite Core [Telegram group](t.me/ferrite_core), you can receive up to 𝔽 500 by sending your wallet address to @kohgt (nikolett) for free - [human faucet payout](https://user-images.githubusercontent.com/101822992/209724600-9b4da7c6-20fd-4f6c-b4e0-d1d255cb0659.PNG). 
+> If you would like to contribute to this "faucet" to increase the payouts you can send ferrites to F9ijqvu739PjiQ4tkwNsUenaqwE5sy2x1E (contains 15,000 coins)
 
 This wallet address can be used to transfer coins. For more information on how to send ferrite coins, read on to the next part.
+
 
 # Sending coins
 
 # Mining coins
+
+
