@@ -2,10 +2,10 @@
 Pools in alphabetical order.
 
 ### [Findblocks Pool](https://findblocks.net/)
-Fees: 0.50% (share), 1.00% (solo)
-stratum+tcp://findblocks.net:7974
-username: YOUR_WALLET_ADDRESS_HERE  
-password: c=FEC 
+Fees: 0.50% (share), 1.00% (solo)  
+stratum+tcp://findblocks.net:7974  
+username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
 
 ### [Lucky Dog Pool](https://luckydogpool.com/)
 Fees: 1.00%  
