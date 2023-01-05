@@ -1,6 +1,6 @@
 # Thank you pool owners for listing ferrite on your stratum servers. Your support is greatly appreciated.
 Pools in alphabetical order.
-### The full list of Mining Pools are available at [miningpoolstats](https://miningpoolstats.stream/ferrite).
+The full list of Mining Pools are available at [miningpoolstats](https://miningpoolstats.stream/ferrite).
 
 ### [0769 Mining Pool](https://www.0769.it/)
 Location: US | Europe | Asia  
