@@ -6,9 +6,12 @@ An installation guide is available [here](https://github.com/koh-gt/ferrite-core
 
 Places to [rent](https://github.com/koh-gt/ferrite-core/wiki/Rent-an-ASIC-miner) mining equipment.
 
+[Block explorer](http://explorer.ferritecoin.org)
+[Website WIP](http://www.ferritecoin.org)
+
 <placeholder text>
 
 To do list -
-Set up stratum mining pool.
+Set up a beautiful webpage to link the block explorer, downloads and faucet.
 Faucet to give out free FEC.
 
