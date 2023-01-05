@@ -2,6 +2,9 @@
 Pools in alphabetical order.
 The full list of Mining Pools are available at [miningpoolstats](https://miningpoolstats.stream/ferrite).
 
+## Recommended pools.
+Choose a pool that has the lowest latency to your mining location. This can reduce the rate of orphaned blocks.
+
 ### [0769 Mining Pool](https://www.0769.it/)
 Location: US | Europe | Asia  
 Fees: 0.50%  
@@ -51,11 +54,11 @@ username: YOUR_WALLET_ADDRESS_HERE
 password: c=FEC  
 
 ~
-## Pools listed below may have very high fees. long payout times or high minimum payouts.
+## Pools listed below may have very high fees, long payout times or high minimum payouts.
 
 ### [MiningMyPool](https://miningmypool.com/)
 Location: US East 
-Fees: 20.00% (!!)
+Fees: 20.00% (!)
 Payout: 180 minutes, minimum 𝔽 0.001
 stratum+tcp://stratum.miningmypool.com:0.0.0.0  
 username: YOUR_WALLET_ADDRESS_HERE  
