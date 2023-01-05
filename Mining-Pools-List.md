@@ -2,7 +2,7 @@
 Pools in alphabetical order.
 The full list of Mining Pools are available at [miningpoolstats](https://miningpoolstats.stream/ferrite).
 
-## Recommended pools.
+## Recommended pools
 Choose a pool that has the lowest latency to your mining location. This can reduce the rate of orphaned blocks.
 
 ### [0769 Mining Pool](https://www.0769.it/)
