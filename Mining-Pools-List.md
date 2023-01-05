@@ -3,37 +3,49 @@ Pools in alphabetical order.
 ### The full list of Mining Pools are available at [miningpoolstats](https://miningpoolstats.stream/ferrite).
 
 ### [0769 Mining Pool](https://www.0769.it/)
-Fees: 0.50%
-stratum+tcp://us.0769.it:3433
-username: YOUR_WALLET_ADDRESS_HERE   
-password: c=FEC
+Location: US | Europe | Asia  
+Fees: 0.50%  
+Payout: 120 minutes, minimum 𝔽 0.001
+stratum+tcp://us.0769.it:3433  
+username: YOUR_WALLET_ADDRESS_HERE     
+password: c=FEC  
 
 ### [Findblocks Pool](https://findblocks.net/)
+Location:   
 Fees: 0.50% (share), 1.00% (solo)  
+Payout: 120 minutes, minimum 𝔽 0.001
 stratum+tcp://findblocks.net:7974  
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
 ### [Lucky Dog Pool](https://luckydogpool.com/)
+Location: US East  
 Fees: 1.00%  
+Payout: 60 minutes, minimum 𝔽 0.001
 stratum+tcp://luckydogpool.com:7061   
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
 
 ### [pools.win Pool](https://pools.win/)
+Location:  
 Fees: 0.50%  
+Payout: 120 minutes, minimum 𝔽 0.001
 stratum+tcp://pool.pools.win:3433   
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
 
 ### [SPOOLS](https://spools.online/)
+Location: EU | US | Asia  
 Fees: 0.45% (share), 1.00% (solo)  
+Payout: 60 minutes, minimum 𝔽 0.001
 stratum+tcp://spools.online:3485  
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
 
 ### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)
+Location: EU  
 Fees: 1.00% 
+Payout: 120 minutes, minimum 𝔽 0.001
 stratum+tcp://eu.zeusminingpool.com:9764  
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC  
