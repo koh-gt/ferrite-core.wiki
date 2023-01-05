@@ -51,6 +51,7 @@ username: YOUR_WALLET_ADDRESS_HERE
 password: c=FEC  
 
 ~
+## Pools listed below may have very high fees. long payout times or high minimum payouts.
 
 ### [MiningMyPool](https://miningmypool.com/)
 Location: US East 
