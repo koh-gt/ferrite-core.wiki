@@ -13,6 +13,14 @@ stratum+tcp://us.0769.it:3433
 username: YOUR_WALLET_ADDRESS_HERE     
 password: c=FEC  
 
+### [CMINER](https://cminer.org/)
+Location:   
+Fees: 0.50% (share), 0.50% (solo)  
+Payout: 60 minutes, minimum 𝔽 0.001
+stratum+tcp://cminer.org:2870  
+username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
+
 ### [Findblocks Pool](https://findblocks.net/)
 Location:   
 Fees: 0.50% (share), 1.00% (solo)  
