@@ -21,14 +21,6 @@ stratum+tcp://cminer.org:2870
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
-### [Findblocks Pool](https://findblocks.net/)
-Location:   
-Fees: 0.50% (share), 1.00% (solo)  
-Payout: 120 minutes, minimum 𝔽 0.001
-stratum+tcp://findblocks.net:7974  
-username: YOUR_WALLET_ADDRESS_HERE   
-password: c=FEC  
-
 ### [Lucky Dog Pool](https://luckydogpool.com/)
 Location: US East  
 Fees: 1.00%  
@@ -59,6 +51,17 @@ Fees: 1.00%
 Payout: 120 minutes, minimum 𝔽 0.001
 stratum+tcp://eu.zeusminingpool.com:9764  
 username: YOUR_WALLET_ADDRESS_HERE  
+password: c=FEC  
+
+~
+## Currently offline pools / API Error
+
+### [Findblocks Pool](https://findblocks.net/)
+Location:   
+Fees: 0.50% (share), 1.00% (solo)  
+Payout: 120 minutes, minimum 𝔽 0.001
+stratum+tcp://findblocks.net:7974  
+username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
 ~
