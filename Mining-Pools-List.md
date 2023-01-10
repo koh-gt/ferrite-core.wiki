@@ -56,11 +56,19 @@ password: c=FEC
 ~
 ## Currently offline pools / API Error
 
+### [coinXpool](https://coinxpool.com/)
+Location:   
+Fees: 0.40% (share), 0.80% (solo)  
+Payout: 180 minutes
+stratum+tcp://eu.coinXpool.com:????   
+username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
+
 ### [Findblocks Pool](https://findblocks.net/)
 Location:   
 Fees: 0.50% (share), 1.00% (solo)  
 Payout: 120 minutes, minimum 𝔽 0.001
-stratum+tcp://findblocks.net:7974  
+stratum+tcp://findblocks.net:7974   
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
