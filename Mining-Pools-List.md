@@ -15,7 +15,7 @@ password: c=FEC
 
 ### [CMINER](https://cminer.org/)
 Location:   
-Fees: 0.50% (share), 0.50% (solo)  
+Fees: 0.50%
 Payout: 60 minutes, minimum 𝔽 0.001
 stratum+tcp://cminer.org:2870  
 username: YOUR_WALLET_ADDRESS_HERE   
@@ -66,6 +66,14 @@ password: c=FEC
 
 ~
 ## Pools listed below may have very high fees, long payout times or high minimum payouts.
+
+### [Bitoreum Mining Pool](https://pool.bitoreum.org/)
+Location:   
+Fees: 20.00% (!)
+Payout: 120 minutes, minimum 𝔽 0.001
+stratum+tcp://eu.pool.bitoreum.org:4417 
+username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
 
 ### [MiningMyPool](https://miningmypool.com/)
 Location: US East 
