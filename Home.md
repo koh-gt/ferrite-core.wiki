@@ -9,9 +9,9 @@
 ### Links
 [Website](http://www.ferritecoin.org)  
 [Block explorer](http://explorer.ferritecoin.org)  
-[`Movement Summary`](http://explorer.ferritecoin.org/movement)  
-[`Rich List`](http://explorer.ferritecoin.org/richlist)
-[`API Documentation`](http://explorer.ferritecoin.org/info) 
+[`Movement Summary`](http://explorer.ferritecoin.org/movement)<br>
+[`Rich List`](http://explorer.ferritecoin.org/richlist)<br>
+[`API Documentation`](http://explorer.ferritecoin.org/info)<br>
 
 <placeholder text>  
 
