@@ -47,7 +47,7 @@ password: c=FEC
 
 ### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)
 Location: EU  
-Fees: 1.00% 
+Fees: 1.00%  
 Payout: 120 minutes, minimum 𝔽 0.001  
 stratum+tcp://eu.zeusminingpool.com:9764  
 username: YOUR_WALLET_ADDRESS_HERE  
@@ -58,7 +58,7 @@ password: c=FEC
 
 ### [MiningMyPool](https://miningmypool.com/)
 Location: US East 
-Fees: 20.00% (!)
+Fees: 20.00% (!)  
 Payout: 180 minutes, minimum 𝔽 0.001  
 stratum+tcp://stratum.miningmypool.com:0.0.0.0  
 username: YOUR_WALLET_ADDRESS_HERE  
@@ -76,7 +76,7 @@ password: x
 
 ### [CMINER](https://cminer.org/)  - API Error  
 Location:   
-Fees: 0.50%
+Fees: 0.50%  
 Payout: 60 minutes, minimum 𝔽 0.001  
 stratum+tcp://cminer.org:2870  
 username: YOUR_WALLET_ADDRESS_HERE   
