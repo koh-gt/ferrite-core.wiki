@@ -8,7 +8,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 ### [0769 Mining Pool](https://www.0769.it/)
 Location: US | Europe | Asia  
 Fees: 0.50%  
-Payout: 120 minutes, minimum 𝔽 0.001
+Payout: 120 minutes, minimum 𝔽 0.001  
 stratum+tcp://us.0769.it:3433  
 username: YOUR_WALLET_ADDRESS_HERE     
 password: c=FEC  
@@ -24,7 +24,7 @@ password: c=FEC
 ### [Lucky Dog Pool](https://luckydogpool.com/)
 Location: US East  
 Fees: 1.00%  
-Payout: 60 minutes, minimum 𝔽 0.001
+Payout: 60 minutes, minimum 𝔽 0.001  
 stratum+tcp://luckydogpool.com:7061   
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
@@ -32,7 +32,7 @@ password: c=FEC
 ### [pools.win Pool](https://pools.win/)
 Location:  
 Fees: 0.50%  
-Payout: 120 minutes, minimum 𝔽 0.001
+Payout: 120 minutes, minimum 𝔽 0.001  
 stratum+tcp://pool.pools.win:3433   
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
@@ -40,7 +40,7 @@ password: c=FEC
 ### [SPOOLS](https://spools.online/)
 Location: EU | US | Asia  
 Fees: 0.45% (share), 1.00% (solo)  
-Payout: 60 minutes, minimum 𝔽 0.001
+Payout: 60 minutes, minimum 𝔽 0.001  
 stratum+tcp://spools.online:3485  
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
@@ -48,7 +48,7 @@ password: c=FEC
 ### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)
 Location: EU  
 Fees: 1.00% 
-Payout: 120 minutes, minimum 𝔽 0.001
+Payout: 120 minutes, minimum 𝔽 0.001  
 stratum+tcp://eu.zeusminingpool.com:9764  
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC  
@@ -59,7 +59,7 @@ password: c=FEC
 ### [MiningMyPool](https://miningmypool.com/)
 Location: US East 
 Fees: 20.00% (!)
-Payout: 180 minutes, minimum 𝔽 0.001
+Payout: 180 minutes, minimum 𝔽 0.001  
 stratum+tcp://stratum.miningmypool.com:0.0.0.0  
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC  
@@ -67,7 +67,7 @@ password: c=FEC
 ### [Mining Coins](http://www.mining-coins.com)  
 Fees: 50.00% (!!)  
 Payout: 10 minutes
-stratum+tcp://161.97.83.204:3181  
+stratum+tcp://161.97.83.204:3181   
 username: YOUR_WALLET_ADDRESS_HERE  
 password: x  
 
@@ -77,7 +77,7 @@ password: x
 ### [CMINER](https://cminer.org/)  - API Error  
 Location:   
 Fees: 0.50%
-Payout: 60 minutes, minimum 𝔽 0.001
+Payout: 60 minutes, minimum 𝔽 0.001  
 stratum+tcp://cminer.org:2870  
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
@@ -85,7 +85,7 @@ password: c=FEC
 ### [coinXpool](https://coinxpool.com/)  - API Error  
 Location:   
 Fees: 0.40% (share), 0.80% (solo)  
-Payout: 180 minutes
+Payout: 180 minutes  
 stratum+tcp://eu.coinXpool.com:????   
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
@@ -93,7 +93,7 @@ password: c=FEC
 ### [Findblocks Pool](https://findblocks.net/)  - Cannot connect to pool  
 Location: Asia  
 Fees: 0.50%  
-Payout: 180 minutes, minimum 𝔽 0.001  
+Payout: 180 minutes, minimum 𝔽 0.001    
 stratum+tcp://findblocks.net:3453   
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
