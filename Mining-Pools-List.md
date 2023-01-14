@@ -54,6 +54,24 @@ username: YOUR_WALLET_ADDRESS_HERE
 password: c=FEC  
 
 ~
+## Pools listed below may have very high fees, long payout times or high minimum payouts.
+
+### [MiningMyPool](https://miningmypool.com/)
+Location: US East 
+Fees: 20.00% (!)
+Payout: 180 minutes, minimum 𝔽 0.001
+stratum+tcp://stratum.miningmypool.com:0.0.0.0  
+username: YOUR_WALLET_ADDRESS_HERE  
+password: c=FEC  
+
+### [Mining Coins](http://www.mining-coins.com)  
+Fees: 50.00% (!!)  
+Payout: 10 minutes
+stratum+tcp://161.97.83.204:3181  
+username: YOUR_WALLET_ADDRESS_HERE  
+password: x  
+
+~
 ## Currently offline pools / API Error
 
 ### [CMINER](https://cminer.org/)  - API Error  
@@ -81,20 +99,4 @@ username: YOUR_WALLET_ADDRESS_HERE
 password: c=FEC  
 
 
-~
-## Pools listed below may have very high fees, long payout times or high minimum payouts.
 
-### [MiningMyPool](https://miningmypool.com/)
-Location: US East 
-Fees: 20.00% (!)
-Payout: 180 minutes, minimum 𝔽 0.001
-stratum+tcp://stratum.miningmypool.com:0.0.0.0  
-username: YOUR_WALLET_ADDRESS_HERE  
-password: c=FEC  
-
-### [Mining Coins](http://www.mining-coins.com)  
-Fees: 50.00% (!!)  
-Payout: 10 minutes
-stratum+tcp://161.97.83.204:3181  
-username: YOUR_WALLET_ADDRESS_HERE  
-password: x  
