@@ -2,8 +2,8 @@
 
 An installation guide is available [here](https://github.com/koh-gt/ferrite-core/wiki/Getting-Started).  
 
-### [List](https://github.com/koh-gt/ferrite-core/wiki/Mining-Pools-List) of available ferrite mining pools.  
-### [List](https://github.com/koh-gt/ferrite-core/wiki/Trading-Exchanges) of exchanges to trade FEC.  
+### [List of available ferrite mining pools.](https://github.com/koh-gt/ferrite-core/wiki/Mining-Pools-List) 
+### [List of exchanges to trade FEC.](https://github.com/koh-gt/ferrite-core/wiki/Trading-Exchanges)  
 
 Places to [rent](https://github.com/koh-gt/ferrite-core/wiki/Rent-an-ASIC-miner) mining equipment.  
 
