@@ -12,7 +12,3 @@
 
 <placeholder text>  
 
-### To do list -  
-Set up a faucet to give out free FEC?  
-Improve webpage - tradingview  
-
