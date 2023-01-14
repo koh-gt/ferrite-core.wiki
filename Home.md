@@ -1,14 +1,17 @@
 ## Welcome to the ferrite-core wiki!  
 
-An installation guide is available [here](https://github.com/koh-gt/ferrite-core/wiki/Getting-Started).  
+### FAQ
+[**Installation Guide**](https://github.com/koh-gt/ferrite-core/wiki/Getting-Started).  
+[**List of available ferrite mining pools.**](https://github.com/koh-gt/ferrite-core/wiki/Mining-Pools-List) 
+[**List of exchanges to trade FEC.**](https://github.com/koh-gt/ferrite-core/wiki/Trading-Exchanges)  
+[**Places to rent mining equipment.**](https://github.com/koh-gt/ferrite-core/wiki/Rent-an-ASIC-miner) 
 
-### [List of available ferrite mining pools.](https://github.com/koh-gt/ferrite-core/wiki/Mining-Pools-List) 
-### [List of exchanges to trade FEC.](https://github.com/koh-gt/ferrite-core/wiki/Trading-Exchanges)  
-
-Places to [rent](https://github.com/koh-gt/ferrite-core/wiki/Rent-an-ASIC-miner) mining equipment.  
-
+### Links
 [Website](http://www.ferritecoin.org)  
 [Block explorer](http://explorer.ferritecoin.org)  
+`[Movement Summary](http://explorer.ferritecoin.org/movement)`
+`[Rich List](http://explorer.ferritecoin.org/richlist)`
+`[API Documentation](http://explorer.ferritecoin.org/info)`
 
 <placeholder text>  
 
