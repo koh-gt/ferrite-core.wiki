@@ -13,6 +13,6 @@ Places to [rent](https://github.com/koh-gt/ferrite-core/wiki/Rent-an-ASIC-miner)
 <placeholder text>  
 
 ### To do list -  
-Set up a faucet to give out free FEC.  
-Improve webpage - tradingview?  
+Set up a faucet to give out free FEC?  
+Improve webpage - tradingview  
 
