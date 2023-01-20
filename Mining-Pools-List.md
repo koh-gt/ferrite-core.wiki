@@ -22,7 +22,7 @@ username: YOUR_WALLET_ADDRESS_HERE
 password: c=FEC  
 
 
-### [CMINER](https://cminer.org/)  - API Error  
+### [CMINER](https://cminer.org/)   
 Location:   
 Fees: 0.50%  
 Payout: 60 minutes, minimum 𝔽 0.001  
