@@ -90,14 +90,6 @@ stratum+tcp://cminer.org:2870
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
-### [coinXpool](https://coinxpool.com/)  - API Error  
-Location:   
-Fees: 0.40% (share), 0.80% (solo)  
-Payout: 180 minutes  
-stratum+tcp://eu.coinXpool.com:????   
-username: YOUR_WALLET_ADDRESS_HERE   
-password: c=FEC  
-
 ### [Findblocks Pool](https://findblocks.net/)  - Cannot connect to pool  
 Location: Asia  
 Fees: 0.50%  
