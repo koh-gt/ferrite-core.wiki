@@ -21,6 +21,14 @@ stratum+tcp://eu.pool.bitoreum.org:4417
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
+### [coinXpool](https://coinxpool.com/)  
+Location:   
+Fees: 0.10%  
+Payout: 180 minutes, minimum 𝔽 0.001   
+stratum+tcp://eu.coinXpool.com:5672 
+username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
+
 ### [Lucky Dog Pool](https://luckydogpool.com/)
 Location: US East  
 Fees: 1.00%  
