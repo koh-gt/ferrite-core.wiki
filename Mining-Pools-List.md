@@ -82,14 +82,6 @@ password: x
 ~
 ## Currently offline pools / API Error
 
-### [CMINER](https://cminer.org/)   
-Location:   
-Fees: 0.50%  
-Payout: 60 minutes, minimum 𝔽 0.001  
-stratum+tcp://cminer.org:2870  
-username: YOUR_WALLET_ADDRESS_HERE   
-password: c=FEC  
-
 ### [Findblocks Pool](https://findblocks.net/)  - Cannot connect to pool  
 Location: Asia  
 Fees: 0.50%  
@@ -98,7 +90,7 @@ stratum+tcp://findblocks.net:3453
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
-### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)
+### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)  - Temporarily down
 Location: EU  
 Fees: 1.00%  
 Payout: 120 minutes, minimum 𝔽 0.001  
