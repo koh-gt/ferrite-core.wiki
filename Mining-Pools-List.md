@@ -21,7 +21,6 @@ stratum+tcp://eu.pool.bitoreum.org:4417
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
-
 ### [CMINER](https://cminer.org/)   
 Location:   
 Fees: 0.50%  
@@ -62,14 +61,6 @@ stratum+tcp://spools.online:3485
 username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC   
 
-### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)
-Location: EU  
-Fees: 1.00%  
-Payout: 120 minutes, minimum 𝔽 0.001  
-stratum+tcp://eu.zeusminingpool.com:9764  
-username: YOUR_WALLET_ADDRESS_HERE  
-password: c=FEC  
-
 ~
 ## Pools listed below may have very high fees, long payout times or high minimum payouts.
 
@@ -91,12 +82,28 @@ password: x
 ~
 ## Currently offline pools / API Error
 
+### [CMINER](https://cminer.org/)   
+Location:   
+Fees: 0.50%  
+Payout: 60 minutes, minimum 𝔽 0.001  
+stratum+tcp://cminer.org:2870  
+username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
+
 ### [Findblocks Pool](https://findblocks.net/)  - Cannot connect to pool  
 Location: Asia  
 Fees: 0.50%  
 Payout: 180 minutes, minimum 𝔽 0.001    
 stratum+tcp://findblocks.net:3453   
 username: YOUR_WALLET_ADDRESS_HERE   
+password: c=FEC  
+
+### [Zeus Mining Pool](https://zeusminingpool.com/site/mining)
+Location: EU  
+Fees: 1.00%  
+Payout: 120 minutes, minimum 𝔽 0.001  
+stratum+tcp://eu.zeusminingpool.com:9764  
+username: YOUR_WALLET_ADDRESS_HERE  
 password: c=FEC  
 
 
