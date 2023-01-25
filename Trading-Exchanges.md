@@ -1,8 +1,8 @@
-Ferrite is currently listed on 1 exchange  
+Ferrite is currently listed on 2 exchanges  
 
 ## Exchange list  
 
-### [BitxOnex](https://snowflakex.net/)  
+### [BitxOnex](https://www.bitxonex.com/)  
 Prices last updated on 22 Jan 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
