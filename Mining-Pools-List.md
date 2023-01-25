@@ -5,9 +5,9 @@ The full list of Mining Pools are available at [miningpoolstats](https://miningp
 ## Recommended pools
 Choose a pool that has the lowest latency to your mining location. This can reduce the rate of orphaned blocks.
 
-| Pool                | Stratum link            | Username | Password | Fees            | Payout Time  |Minimum Payout| Location |
-|---------------------|-------------------------|----------|----------|-----------------|--------------|--------------|----------|
-|[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://us.0769.it:3433|WALLET_ADDR_HERE|c=FEC|120 min|0.001|US EU Asia|
+| Pool                | Stratum link      | Username | Password | Fees            | Payout Time  |Minimum Payout| Location |
+|---------------------|-------------------|----------|----------|-----------------|--------------|--------------|----------|
+|[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://us.0769.it:3433|YOUR_WALLET_ADDRESS_HERE|c=FEC|120 min|0.001|US EU Asia|
    
 
 ### [0769 Mining Pool](https://www.0769.it/)
