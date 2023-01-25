@@ -29,7 +29,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 | Pool                | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
 |[Findblocks Pool](https://findblocks.net/)|stratum+tcp://<br>findblocks.net:3453|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|180 min|0.001  |Asia|
-|[Zeus Mining Pool](https://zeusminingpool.com/site/mining)|stratum+tcp://<br>eu.zeusminingpool.com:9764|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|120 min|0.001  |EU|
+|[Zeus Pool](https://zeusminingpool.com/site/mining)|stratum+tcp://<br>eu.zeusminingpool.com:9764|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|120 min|0.001  |EU|
 
 
 
