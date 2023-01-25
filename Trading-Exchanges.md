@@ -4,10 +4,11 @@ Ferrite is currently listed on 1 exchange
 
 ### [Snowflakex](https://snowflakex.net/)  
 Prices last updated on 22 Jan 2023  
-
-`Offer:  0.0000 0002 BTC  |  Bid:  0.0000 0001 BTC   `  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   
-`Offer:  0.0002 98   USDT |  Bid:  0.0002 40   USDT  `  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)   
-`Offer:  0.0095 0000 SNW  |  Bid:  0.0080 0000 SNW   `  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)  
+|          Offer   |             Bid  |          Links  |
+|------------------|------------------|-----------------|
+|0.0000 0002 BTC   |0.0000 0001 BTC   |  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   |  
+|0.0002 98   USDT  |0.0002 40   USDT  |  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)  |  
+|0.0095 0000 SNW   |0.0080 0000 SNW   |  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)   |  
 
 ## Economics  
 Past price updates (average bid)  
