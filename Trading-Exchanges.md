@@ -1,5 +1,3 @@
-Ferrite is currently listed on 2 exchanges  
-
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
