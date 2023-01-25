@@ -7,14 +7,13 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 
 |   Pool                      | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
-|[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
-|[Bitoreum Mining Pool](https://pool.bitoreum.org/)|stratum+tcp://<br>eu.pool.bitoreum.org:4417|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|?|
+|[0769pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
+|[Bitoreum Pool](https://pool.bitoreum.org/)|stratum+tcp://<br>eu.pool.bitoreum.org:4417|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|?|
 |[CMINER](https://cminer.org/)|stratum+tcp://<br>cminer.org:2870|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|60 min|0.001  |?|
 |[coinXpool](https://coinxpool.com/)|stratum+tcp://<br>eu.coinXpool.com:5672|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.10%|180 min|0.001  |?|
 |[Lucky Dog Pool](https://luckydogpool.com/)|stratum+tcp://<br>luckydogpool.com:7061|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US East|
 |[pools.win Pool](https://pools.win/)|stratum+tcp://<br>pool.pools.win:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |?|
 |[SPOOLS](https://spools.online/)|stratum+tcp://<br>spools.online:3485|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.45% - 1.00%|60 min|0.001  |US EU Asia|
-|[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
 
 ~
 ## Pools listed below may have very high fees, long payout times or high minimum payouts.
