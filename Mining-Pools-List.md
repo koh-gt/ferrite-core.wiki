@@ -16,7 +16,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[SPOOLS](https://spools.online/)|stratum+tcp://<br>spools.online:3485|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.45% - 1.00%|60 min|0.001  |US EU Asia|
 
 ~
-## Pools listed below may have very high fees, long payout times or high minimum payouts.
+## Higher fee pools
 
 | Pool                | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
@@ -24,7 +24,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[Mining Coins](http://www.mining-coins.com)|stratum+tcp://<br>161.97.83.204:3181|YOUR_WALLET_<br>ADDRESS_HERE|x|50.00%|10 min|?  |?|
 
 ~
-## Currently offline pools / API Error
+## Temporarily offline pools
 
 | Pool                | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
