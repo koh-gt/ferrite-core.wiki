@@ -7,26 +7,20 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 
 | Pool                | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |---------------------|-------------------|----------|----------|-------------|----------|----------|----------|
-|### [0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
-|### [Bitoreum Mining Pool](https://pool.bitoreum.org/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
+|[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
+|[Bitoreum Mining Pool](https://pool.bitoreum.org/)|stratum+tcp://<br>eu.pool.bitoreum.org:4417|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|?|
+|[CMINER](https://cminer.org/)|stratum+tcp://<br>cminer.org:2870|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|60 min|0.001  |?|
 |[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
 |[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
 |[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
 |[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
 |[0769 Mining Pool](https://www.0769.it/)|stratum+tcp://<br>us.0769.it:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |US EU Asia|
 
-Location:   
-Fees: 0.10%  
-Payout: 120 minutes, minimum 𝔽 0.001   
-stratum+tcp://eu.pool.bitoreum.org:4417  
-username: YOUR_WALLET_ADDRESS_HERE   
-password: c=FEC  
-
-### [CMINER](https://cminer.org/)   
+###   
 Location:   
 Fees: 0.50%  
 Payout: 60 minutes, minimum 𝔽 0.001  
-stratum+tcp://cminer.org:2870  
+  stratum+tcp://cminer.org:2870
 username: YOUR_WALLET_ADDRESS_HERE   
 password: c=FEC  
 
