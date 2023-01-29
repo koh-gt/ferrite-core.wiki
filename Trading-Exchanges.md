@@ -4,16 +4,16 @@
 Prices last updated on 30 Jan 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
-|0.0004 30   USDT  |0.0004 00   USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0004 3000 USDT  |0.0004 0000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
 |0.0000 0400 LTC   |0.0000 0330 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ### [Snowflakex](https://snowflakex.net/)  - Under upgrading maintenence
-Prices last updated on 22 Jan 2023  
+Prices last updated on 28 Jan 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
-|0.0000 0002 BTC   |0.0000 0001 BTC   |  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   |  
-|0.0003 40   USDT  |0.0001 75   USDT  |  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)  |  
-|0.0100 0000 SNW   |0.0090 0000 SNW   |  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)   |  
+|0.0000 0003 BTC   |0.0000 0002 BTC   |  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   |  
+|0.0003 4000 USDT  |0.0001 7500 USDT  |  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)  |  
+|0.0200 0000 SNW   |0.0100 0000 SNW   |  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)   |  
 
 ## Economics  
 Past price updates (average bid)  
