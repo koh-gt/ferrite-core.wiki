@@ -1,11 +1,11 @@
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 30 Jan 2023  
+Prices last updated on 2 Feb 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
-|0.0004 3000 USDT  |0.0004 0000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0000 0400 LTC   |0.0000 0330 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
+|0.0007 5000 USDT  |0.0007 2000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0000 0600 LTC   |0.0000 0260 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ### [Snowflakex](https://snowflakex.net/)  - Under upgrading maintenence
 Prices last updated on 28 Jan 2023  
