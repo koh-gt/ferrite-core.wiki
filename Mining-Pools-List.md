@@ -14,6 +14,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[Lucky Dog Pool](https://luckydogpool.com/)|stratum+tcp://<br>luckydogpool.com:7061|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US East|
 |[pools.win Pool](https://pools.win/)|stratum+tcp://<br>pool.pools.win:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |?|
 |[SPOOLS](https://spools.online/)|stratum+tcp://<br>spools.online:3485|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.45% - 1.00%|60 min|0.001  |US EU Asia|
+|[Zeus Pool](https://zeusminingpool.com/site/mining)|stratum+tcp://<br>eu.zeusminingpool.com:9764|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|120 min|0.001  |EU|
 
 ~
 ## Higher fee pools
@@ -29,7 +30,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 | Pool                | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
 |[Findblocks Pool](https://findblocks.net/)|stratum+tcp://<br>findblocks.net:3453|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|180 min|0.001  |Asia|
-|[Zeus Pool](https://zeusminingpool.com/site/mining)|stratum+tcp://<br>eu.zeusminingpool.com:9764|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|120 min|0.001  |EU|
+
 
 
 
