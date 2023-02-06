@@ -19,13 +19,5 @@ Past price updates (average bid)
 |2023 01 13  |      0.0001 50 |   5 018 400.0000 0000  |            752.56  |  +   ∞ %  | 
 |2022 11 22  |      0.0000 00 |         100.0000 0000  |              0.00  |           |
 
-### [Snowflakex](https://snowflakex.net/)  - Scam exchange
-Prices last updated on 28 Jan 2023  
-|          Offer   |             Bid  |          Links  |
-|------------------|------------------|-----------------|
-|0.0000 0003 BTC   |0.0000 0002 BTC   |  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   |  
-|0.0003 4000 USDT  |0.0001 7500 USDT  |  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)  |  
-|0.0200 0000 SNW   |0.0100 0000 SNW   |  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)   |  
-
 
 
