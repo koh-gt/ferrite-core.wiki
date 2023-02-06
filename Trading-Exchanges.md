@@ -7,14 +7,6 @@ Prices last updated on 2 Feb 2023
 |0.0007 5000 USDT  |0.0007 2000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
 |0.0000 0600 LTC   |0.0000 0260 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
-### [Snowflakex](https://snowflakex.net/)  - Under upgrading maintenence
-Prices last updated on 28 Jan 2023  
-|          Offer   |             Bid  |          Links  |
-|------------------|------------------|-----------------|
-|0.0000 0003 BTC   |0.0000 0002 BTC   |  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   |  
-|0.0003 4000 USDT  |0.0001 7500 USDT  |  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)  |  
-|0.0200 0000 SNW   |0.0100 0000 SNW   |  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)   |  
-
 ## Economics  
 Past price updates (average bid)  
 |YYYY MM DD  |   FEC / USDT   |    Circulating (FEC)   |  Market Cap (USD)  |  Change   |
@@ -26,6 +18,14 @@ Past price updates (average bid)
 |2023 01 16  |      0.0002 00 |   5 401 400.0000 0000  |           1080.28  |  +43.55%  | 
 |2023 01 13  |      0.0001 50 |   5 018 400.0000 0000  |            752.56  |  +   ∞ %  | 
 |2022 11 22  |      0.0000 00 |         100.0000 0000  |              0.00  |           |
+
+### [Snowflakex](https://snowflakex.net/)  - Scam exchange
+Prices last updated on 28 Jan 2023  
+|          Offer   |             Bid  |          Links  |
+|------------------|------------------|-----------------|
+|0.0000 0003 BTC   |0.0000 0002 BTC   |  [`FEC / BTC`]( https://snowflakex.net/exchange/FEC/BTC)   |  
+|0.0003 4000 USDT  |0.0001 7500 USDT  |  [`FEC / USDT`](https://snowflakex.net/exchange/FEC/USDT)  |  
+|0.0200 0000 SNW   |0.0100 0000 SNW   |  [`FEC / SNW`]( https://snowflakex.net/exchange/FEC/SNW)   |  
 
 
 
