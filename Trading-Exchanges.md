@@ -1,7 +1,7 @@
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 2 Feb 2023  
+Prices last updated on 8 Feb 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
 |0.0006 0000 USDT  |0.0005 1000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
