@@ -4,13 +4,14 @@
 Prices last updated on 2 Feb 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
-|0.0007 5000 USDT  |0.0007 2000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0000 0600 LTC   |0.0000 0260 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
+|0.0006 0000 USDT  |0.0005 1000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0000 0900 LTC   |0.0000 0500 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ## Economics  
 Past price updates (average bid)  
 |YYYY MM DD  |   FEC / USDT   |    Circulating (FEC)   |  Market Cap (USD)  |  Change   |
 |------------|----------------|------------------------|--------------------|-----------|
+|2023 02 08  |      0.0005 10 |   7 769 100.0000 0000  |           3962.24  |  -23.56%  |
 |2023 02 02  |      0.0007 20 |   7 198 900.0000 0000  |           5183.21  |  +90.91%  |
 |2023 01 30  |      0.0004 00 |   6 787 500.0000 0000  |           2715.00  | +115.86%  |
 |2023 01 25  |      0.0002 00 |   6 288 700.0000 0000  |           1257.74  |  -10.90%  |
