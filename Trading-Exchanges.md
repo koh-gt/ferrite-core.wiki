@@ -11,7 +11,7 @@ Prices last updated on 8 Feb 2023
 Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
-|2023 02 08  <br>  |      0.0005 10 |   7 769 100.0000 0000         |           3962.24  <br> ` -23.56%`  | Coins stolen by SnowflakeX closure     |
+|2023 02 08  <br>  |      0.0005 10 |   7 769 100.0000 0000         |           3962.24  <br> ` -23.56%`  | Coins stolen by SnowflakeX exit scam   |
 |2023 02 02  <br>  |      0.0007 20 |   7 198 900.0000 0000         |           5183.21  <br> ` +90.91%`  |                                        |
 |2023 01 30  <br>  |      0.0004 00 |   6 787 500.0000 0000         |           2715.00  <br> `+115.86%`  |                                        |
 |2023 01 25  <br>  |      0.0002 00 |   6 288 700.0000 0000         |           1257.74  <br> ` -10.90%`  | Listed on BitxOnex                     |
@@ -19,6 +19,28 @@ Past price updates (average bid)
 |2023 01 16  <br>  |      0.0002 00 |   5 401 400.0000 0000         |           1080.28  <br> ` +43.55%`  |                                        | 
 |2023 01 13  <br>  |      0.0001 50 |   5 018 400.0000 0000         |            752.56  <br> ` NA    %`  | Listed on SnowflakeX                   | 
 |2022 11 22  <br>  |      0.0000 00 |         100.0000 0000         |              0.00  <br> ` NA    %`  |                                        |
+
+### Extras
+`SnowflakeX, a platform once bright,`
+`A place where traders go day and night.`
+`A site once trusted, now all in vain,`
+`Its reputation tarnished, with disdain.`
+
+`Withdrawals delayed, coins vanished,`
+`A situation that left traders anguished.`
+`A scam was clear, beyond a doubt,`
+`Funds were stuck, with no way out.`
+
+`You promised safety, you promised trust,`
+`But now, to many, you're just a bust.`
+`Your actions dark, your deeds unjust,`
+`Leaving users feeling a deep disgust.`
+
+`So here's a message, to those who plundered,`
+`Your actions evil, your hearts sundered.`
+`Justice will come, it's only a matter of time,`
+`And those responsible will pay for their crime.`
+
 
 
 
