@@ -20,27 +20,27 @@ Past price updates (average bid)
 |2023 01 13  <br>  |      0.0001 50 |   5 018 400.0000 0000         |            752.56  <br> ` NA    %`  | Listed on SnowflakeX                   | 
 |2022 11 22  <br>  |      0.0000 00 |         100.0000 0000         |              0.00  <br> ` NA    %`  |                                        |
 
-### Extras
-`SnowflakeX, a platform once bright,`
-`A place where traders go day and night.`
-`A site once trusted, now all in vain,`
-`Its reputation tarnished, with disdain.`
-
-`Withdrawals delayed, coins vanished,`
-`A situation that left traders anguished.`
-`A scam was clear, beyond a doubt,`
-`Funds were stuck, with no way out.`
-
-`You promised safety, you promised trust,`
-`But now, to many, you're just a bust.`
-`Your actions dark, your deeds unjust,`
-`Leaving users feeling a deep disgust.`
-
-`So here's a message, to those who plundered,`
-`Your actions evil, your hearts sundered.`
-`Justice will come, it's only a matter of time,`
-`And those responsible will pay for their crime.`
-
+### Extras  
+`SnowflakeX, a platform once bright,`<br>
+`A place where traders go day and night.`<br>
+`A site once trusted, now all in vain,`<br>
+`Its reputation tarnished, with disdain.`<br>
+<br>
+`Withdrawals delayed, coins vanished,`<br>
+`A situation that left traders anguished.`<br>
+`A scam was clear, beyond a doubt,`<br>
+`Funds were stuck, with no way out.`<br>
+<br>
+`You promised safety, you promised trust,`<br>
+`But now, to many, you're just a bust.`<br>
+`Your actions dark, your deeds unjust,`<br>
+`Leaving users feeling a deep disgust.`<br>
+<br>
+`So here's a message, to those who plundered,`<br>
+`Your actions evil, your hearts sundered.`<br>
+`Justice will come, it's only a matter of time,`<br>
+`And those responsible will pay for their crime.`<br>
+<br>
 
 
 
