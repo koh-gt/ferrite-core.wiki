@@ -1,16 +1,20 @@
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 8 Feb 2023  
+Prices last updated on 11 Feb 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
-|0.0006 0000 USDT  |0.0005 1000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0000 0900 LTC   |0.0000 0500 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
+|0.0005 3000 USDT  |0.0004 2000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0000 0500 LTC   |0.0000 0200 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ## Economics  
+<br>
+![20230211](https://user-images.githubusercontent.com/101822992/218165807-fb2c5843-d8ff-4fc7-80f7-566cfee80c01.png)  
+<br>
 Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 02 11  <br>  |      0.0004 20 |   8 065 900.0000 0000         |           3387.68  <br> ` -14.50%`  |                                        |
 |2023 02 08  <br>  |      0.0005 10 |   7 769 100.0000 0000         |           3962.24  <br> ` -23.56%`  | Coins stolen by SnowflakeX exit scam   |
 |2023 02 02  <br>  |      0.0007 20 |   7 198 900.0000 0000         |           5183.21  <br> ` +90.91%`  |                                        |
 |2023 01 30  <br>  |      0.0004 00 |   6 787 500.0000 0000         |           2715.00  <br> `+115.86%`  |                                        |
