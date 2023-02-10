@@ -8,9 +8,9 @@ Prices last updated on 11 Feb 2023
 |0.0000 0500 LTC   |0.0000 0200 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ## Economics  
-<br>
+
 ![20230211](https://user-images.githubusercontent.com/101822992/218165807-fb2c5843-d8ff-4fc7-80f7-566cfee80c01.png)  
-<br>
+
 Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
