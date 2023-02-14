@@ -11,7 +11,6 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[Bitoreum Pool](https://pool.bitoreum.org/)|stratum+tcp://<br>eu.pool.bitoreum.org:4417|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|United States|
 |[coinXpool](https://coinxpool.com/)|stratum+tcp://<br>eu.coinXpool.com:5672|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.10%|180 min|0.001  |Germany|
 |[Lucky Dog Pool](https://luckydogpool.com/)|stratum+tcp://<br>luckydogpool.com:7061|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US East|
-|[Mine4Coin Pool](https://mine4coin.com/)|stratum+tcp://<br>mine4coin.com:7616|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|180 min|0.001  |Australia|
 |[pools.win Pool](https://pools.win/)|stratum+tcp://<br>pool.pools.win:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |United States|
 |[SPOOLS](https://spools.online/)|stratum+tcp://<br>spools.online:3485|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.45% - 1.00%|60 min|0.001  |US EU Asia|
 |[Zeus Pool](https://zeusminingpool.com/site/mining)|stratum+tcp://<br>eu.zeusminingpool.com:9764|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|120 min|0.001  |EU|
@@ -31,6 +30,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
 |[CMINER](https://cminer.org/)|stratum+tcp://<br>cminer.org:2870|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|60 min|0.001  |?|
 |[Findblocks Pool](https://findblocks.net/)|stratum+tcp://<br>findblocks.net:3453|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|180 min|0.001  |United Kingdom|
+|[Mine4Coin Pool](https://mine4coin.com/)|stratum+tcp://<br>mine4coin.com:7616|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|180 min|0.001  |Australia| 
 
 
 
