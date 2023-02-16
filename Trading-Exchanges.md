@@ -9,7 +9,8 @@ Prices last updated on 14 Feb 2023
 
 ## Economics  
 
-![20230211](https://user-images.githubusercontent.com/101822992/218165807-fb2c5843-d8ff-4fc7-80f7-566cfee80c01.png)  
+![20230216](https://user-images.githubusercontent.com/101822992/219360148-3c1437b1-6d30-4315-b877-1d4f87b6a382.png)
+
 
 Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
