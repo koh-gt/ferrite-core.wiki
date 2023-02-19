@@ -14,7 +14,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[LatinMiners](https://latinminers.com/)|stratum+tcp://<br>usa.latinminers.com:3517|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.30%|180 min|1  |US|
 |[Lucky Dog Pool](https://luckydogpool.com/)|stratum+tcp://<br>luckydogpool.com:7061|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US East|
 |[pools.win Pool](https://pools.win/)|stratum+tcp://<br>pool.pools.win:3433|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |United States|
-|[SPOOLS](https://spools.online/)|stratum+tcp://<br>spools.online:3485|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.45% - 1.00%|60 min|0.001  |US EU Asia|
+|[SPOOLS](https://spools.online/)|stratum+tcp://<br>spools.online:3485|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US EU Asia|
 |[Zeus Pool](https://zeusminingpool.com/site/mining)|stratum+tcp://<br>eu.zeusminingpool.com:9764|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|120 min|0.001  |EU|
 
 ~
