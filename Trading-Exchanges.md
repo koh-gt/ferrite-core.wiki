@@ -8,6 +8,7 @@ Prices last updated on 22 Feb 2023
 |0.0000 0500 LTC   |0.0000 0400 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ## Economics  
+More information on [Coinpaprika - FEC](https://coinpaprika.com/coin/fec-ferrite/)
 
 ![20230222](https://user-images.githubusercontent.com/101822992/220442992-d5be9890-f80f-407f-aefb-489479ef0310.png)
 
