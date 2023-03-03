@@ -1,21 +1,22 @@
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 27 Feb 2023  
+Prices last updated on 4 Mar 2023  
 |          Offer   |             Bid  |          Links  |
 |------------------|------------------|-----------------|
-|0.0001 9511 USDT  |0.0001 5001 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0000 0350 LTC   |0.0000 0001 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
+|0.0001 6000 USDT  |0.0001 3500 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0000 0340 LTC   |0.0000 0095 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ## Economics  
 More information on [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)
 
-![20230227](https://user-images.githubusercontent.com/101822992/221584835-10cf2e9d-c255-4ada-bea0-747c77aef8b9.png)
+![20230304](https://user-images.githubusercontent.com/101822992/222800404-85775933-3df1-428a-b9bb-8be49f08ac5e.png)
 
 
 Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 03 04  <br>  |      0.0001 35 |  10 219 800.0000 0000         |           1379.67  <br> `  -5.81%`  |                                         |
 |2023 02 27  <br>  |      0.0001 50 |   9 764 600.0000 0000         |           1464.79  <br> ` -36.24%`  |                                        |
 |2023 02 22  <br>  |      0.0002 50 |   9 188 900.0000 0000         |           2297.23  <br> ` +52.59%`  |                                        |
 |2023 02 14  <br>  |      0.0001 80 |   8 363 600.0000 0000         |           1505.45  <br> ` -55.56%`  |                                        |
