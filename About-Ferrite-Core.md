@@ -1,13 +1,16 @@
 `From page 3 of Ferrite Core Whitepaper - under review`
 
 # Design Of Ferrite
-**Utilitarian. **<br>
+**Utilitarian**<br>
 Common metal intended to be used as "bad money" under [Gresham's Law](https://en.wikipedia.org/wiki/Gresham%27s_law).<br>
-**Cheap. Low value allows for cheap entry.** <br>
+
+**Low value allows for cheap entry** <br>
 Ferrite is to Litecoin's silver and Bitcoin's gold. <br>
-**Plentiful yet rare supply.**<br>
+
+**Plentiful yet rare supply**<br>
 Total supply is 60.22m which is ~3x larger than Bitcoin's 21m but smaller than Litecoin's 84m.<br>
-**Practical. **<br>
+
+**Practical**<br>
 Block time where block latency is negligible yet transactions are confirmed fast.<br>
 
 # Why create another altcoin?<br>
