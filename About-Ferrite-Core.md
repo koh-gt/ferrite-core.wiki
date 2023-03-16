@@ -28,17 +28,17 @@ A 1% stake in circulating supply could be obtained for $20 since Nov 2022 as of 
 
 ![ferrite-core-main-512px](https://user-images.githubusercontent.com/101822992/225708156-1928d279-5870-44fb-99c6-8ffa5d603ffc.png)
 
-> It has often struck our notice that the course our city runs
-Is the same towards men and money. She has true and worthy sons:
-She has good and ancient silver, she has good and recent gold.
-These are coins untouched with alloys; everywhere their fame is told;
-Not all Hellas holds their equal, not all Barbary far and near.
-Gold or silver, each well minted, tested each and ringing clear.
-Yet, we never use them! Others always pass from hand to hand.
-Sorry brass just struck last week and branded with a wretched brand.
-So with men we know for upright, blameless lives and noble names.
-Trained in music and palaestra, freemen's choirs and freemen's games,
-These we spurn for men of brass... 
+> It has often struck our notice that the course our city runs<br>
+Is the same towards men and money. She has true and worthy sons:<br>
+She has good and ancient silver, she has good and recent gold.<br>
+These are coins untouched with alloys; everywhere their fame is told;<br>
+Not all Hellas holds their equal, not all Barbary far and near.<br>
+Gold or silver, each well minted, tested each and ringing clear.<br>
+Yet, we never use them! Others always pass from hand to hand.<br>
+Sorry brass just struck last week and branded with a wretched brand.<br>
+So with men we know for upright, blameless lives and noble names.<br>
+Trained in music and palaestra, freemen's choirs and freemen's games,<br>
+These we spurn for men of brass... <br>
 
 The Frogs
 Aristophanes (405 B.C.E.)
