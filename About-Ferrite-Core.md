@@ -1,24 +1,24 @@
 `From page 3 of Ferrite Core Whitepaper - under review`
 
 # Design Of Ferrite
-**Utilitarian. **
-Common metal intended to be used as "bad money" under [Gresham's Law](https://en.wikipedia.org/wiki/Gresham%27s_law). See below
-**Cheap. Low value allows for cheap entry.** 
-Ferrite is to Litecoin's silver and Bitcoin's gold.
-**Plentiful yet rare supply.**
-Total supply is 60.22m which is ~3x larger than Bitcoin's 21m but smaller than Litecoin's 84m.
-**Practical. **
-Block time where block latency is negligible yet transactions are confirmed fast.
+**Utilitarian. **<br>
+Common metal intended to be used as "bad money" under [Gresham's Law](https://en.wikipedia.org/wiki/Gresham%27s_law).<br>
+**Cheap. Low value allows for cheap entry.** <br>
+Ferrite is to Litecoin's silver and Bitcoin's gold. <br>
+**Plentiful yet rare supply.**<br>
+Total supply is 60.22m which is ~3x larger than Bitcoin's 21m but smaller than Litecoin's 84m.<br>
+**Practical. **<br>
+Block time where block latency is negligible yet transactions are confirmed fast.<br>
 
-# Why create another altcoin?
-Most coins have overly inflated prices and therefore a high barrier to entry.
-A desire to create a faster, better coin which addresses the challenges brought about by low confirmation times.
-To learn and experiment with cryptocurrency without worrying about the finances.
-To create another coin with a fair start and zero premine.
+# Why create another altcoin?<br>
+Most coins have overly inflated prices and therefore a high barrier to entry.<br>
+A desire to create a faster, better coin which addresses the challenges brought about by low confirmation times.<br>
+To learn and experiment with cryptocurrency without worrying about the finances.<br>
+To create another coin with a fair start and zero premine.<br>
 
-**How is funding raised without a premine/instamine? What is in it for you?**
-A premine/instamine is not necessary to obtain a large holding. As the first person to start this coin, I have the benefit of being the earliest to collect coins while the cost is low at an early stage.
-A 1% stake in circulating supply could be obtained for $20 since Nov 2022 as of now (17 Mar 2023). When a coin is newly listed, most users will sell their coins to obtain revenue, reducing the price. A large stash can then be obtained without resorting to premining.
+**How is funding raised without a premine/instamine? What is in it for you?**<br>
+A premine/instamine is not necessary to obtain a large holding. As the first person to start this coin, I have the benefit of being the earliest to collect coins while the cost is low at an early stage.<br>
+A 1% stake in circulating supply could be obtained for $20 since Nov 2022 as of now (17 Mar 2023). When a coin is newly listed, most users will sell their coins to obtain revenue, reducing the price. A large stash can then be obtained without resorting to premining.<br>
 
 # References:
 [Gresham's law – economics](http://www.britannica.com/topic/Greshams-law). Encyclopædia Britannica. Retrieved 11 Nov 2022.  <br>
