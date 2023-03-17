@@ -12,8 +12,7 @@ More information on [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)
 
 ![20230312](https://user-images.githubusercontent.com/101822992/224503612-1275891e-347e-42a4-9238-3a3aa0704ecb.png)
 
-
-Past price updates (average bid)  
+### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
 |2023 03 12  <br>  |      0.0002 10 |  11 206 200.0000 0000         |           2353.30  <br> ` +70.57%`  |                                         |
@@ -30,6 +29,17 @@ Past price updates (average bid)
 |2023 01 16  <br>  |      0.0002 00 |   5 401 400.0000 0000         |           1080.28  <br> ` +43.55%`  |                                        | 
 |2023 01 13  <br>  |      0.0001 50 |   5 018 400.0000 0000         |            752.56  <br> ` NA    %`  | Listed on SnowflakeX                   | 
 |2022 11 22  <br>  |      0.0000 00 |         100.0000 0000         |              0.00  <br> ` NA    %`  |                                        |
+
+### Exchange listing contributors
+Listing on exchanges usually requires time and effort. Some exchanges charge a listing fee especially for new coins due to their inherent risk.
+To better distribute Ferrite coin and increase its adoption rate, contributors donate funds for Ferrite Core listings.
+This is a list of contributors known by their usernames.
+
+| Name              | Funding round         | Date            |  Amount                  | Equivalent in USD on date |
+|-------------------|-----------------------|-----------------|--------------------------|---------------------------|
+| tkebf             | Round 1 - Under $200  | 2023 03 18      | US$38                    | US$38                     |
+| 你在等什么         | Round 1 - Under $200  | 2023 03 17      | US$18                    | US$18                     |
+
 
 ### Extras  
 `SnowflakeX, a platform once bright,`<br>
