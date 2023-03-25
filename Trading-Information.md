@@ -48,7 +48,7 @@ This is a list of contributors known by their usernames.
 | 你在等什么         | Round 1 - Under $200  | 2023 03 17      | USDT 18                  | US$18                     |
 | Anan7t            | Round 1 - Under $200  | 2023 03 19      | USDT 10                  | US$10                     |
 | Marcos_PM         | Round 1 - Under $200  | 2023 03 19      | BTC 0.00069              | US$10                     |
-| krumblez(https://krumz.co.uk/)| Round 1 - Under $200  | 2023 03 19      | LTC 0.1075                  | US$10                     |
+| [krumblez](https://krumz.co.uk/)| Round 1 - Under $200  | 2023 03 19      | LTC 0.1075                  | US$10                     |
 
 
 
