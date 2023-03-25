@@ -1,18 +1,18 @@
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 19 Mar 2023  
+Prices last updated on 26 Mar 2023  
 |      Last price  |          Links  |
 |------------------|-----------------|
-|0.0001 3956 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0000 0306 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
+|0.0001 3800 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0000 0126 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ### [XeggeX](https://www.xeggex.com/)  
-Prices last updated on 19 Mar 2023  
+Prices last updated on 26 Mar 2023  
 |      Last price  |          Links  |
 |------------------|-----------------|
-|0.0001 3500 USDT  |  [`FEC / USDT`](https://xeggex.com/market/FEC_USDT)  |   
-|0.0000 0154 LTC   |  [`FEC / LTC`](https://xeggex.com/market/FEC_LTC)  |  
+|0.0001 5100 USDT  |  [`FEC / USDT`](https://xeggex.com/market/FEC_USDT)  |   
+|0.0000 0161 LTC   |  [`FEC / LTC`](https://xeggex.com/market/FEC_LTC)  |  
 
 ## Economics  
 More information on [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)
@@ -20,6 +20,7 @@ More information on [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 03 26  <br>  |      0.0001 47 |  12 217 400.0000 0000         |           1795.96  <br> ` +10.00%`  |                                        |
 |2023 03 18  <br>  |      0.0001 37 |  11 917 500.0000 0000         |           1632.70  <br> ` -30.62%`  | Listed on XeggeX                       |
 |2023 03 12  <br>  |      0.0002 10 |  11 206 200.0000 0000         |           2353.30  <br> ` +70.57%`  |                                         |
 |2023 03 04  <br>  |      0.0001 35 |  10 219 800.0000 0000         |           1379.67  <br> `  -5.81%`  |                                         |
@@ -46,6 +47,9 @@ This is a list of contributors known by their usernames.
 | tkebf             | Round 1 - Under $200  | 2023 03 18      | USDT 38                  | US$38                     |
 | 你在等什么         | Round 1 - Under $200  | 2023 03 17      | USDT 18                  | US$18                     |
 | Anan7t            | Round 1 - Under $200  | 2023 03 19      | USDT 10                  | US$10                     |
+| Marcos_PM         | Round 1 - Under $200  | 2023 03 19      | BTC 0.00069              | US$10                     |
+| krumblez(https://krumz.co.uk/)| Round 1 - Under $200  | 2023 03 19      | LTC 0.1075                  | US$10                     |
+
 
 
 ### Extras  
