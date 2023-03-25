@@ -17,6 +17,9 @@ Prices last updated on 26 Mar 2023
 ## Economics  
 More information on [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)
 
+![20230326](https://user-images.githubusercontent.com/101822992/227743290-86083fc2-2b36-4803-8b97-61978fbefb3f.png)
+
+
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
