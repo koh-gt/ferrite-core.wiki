@@ -1,12 +1,7 @@
 # Download links
 
 ### To download Ferrite Core wallet (with GUI, or Graphical User Interface), you can download from the links below.
-Version 1.2.4 (latest as of 21 Jan 2023)
-
-## Quick installer (Qt wallet only)
-Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.4/ferrite-qt.exe) [32-bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.4/ferrite-qt-x86.exe), Linux/OSX [64-bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.4/ferrite-qt-unix.7z)
-## Full installer
-Windows [64bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.4/ferrite-1.2.4-win64-setup.exe) [32-bit](https://github.com/koh-gt/ferrite-core/releases/download/v1.2.4/ferrite-1.2.4-win32-setup.exe)
+[Latest releases](https://github.com/koh-gt/ferrite-core/releases)
 
 # Installation
 This is a quick overview on how to setup and install Ferrite Core on your Windows machine.
