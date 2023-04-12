@@ -30,6 +30,8 @@ A 1% stake in circulating supply could be obtained for $20 since Nov 2022 as of 
 ## Scalability
 _Ferrite is a decentralized digital currency that aims to provide faster, more efficient and secure transactions compared to existing cryptocurrencies. With a block size of 4MB, Ferrite is capable of processing larger amounts of transactions in less time, with an average block time of just 1 minute. Additionally, Ferrite has implemented Segregated Witness (SegWit) and Taproot technology from upstream Bitcoin development, which help to increase the efficiency and privacy of transactions. Segwit transactions that have only Segwit transaction output spending are no longer vulnerable to malleability in which OpenSSL has not enforced the exact integrity of transaction signatures. With its combination of fast transactions, large block sizes, and high levels of security and decentralization, Ferrite Coin aims to provide a valuable improvement to traditional cryptocurrencies._
 
+## Why the hardfork at height 250,000?
+
 ## References:
 [Gresham's law – economics](http://www.britannica.com/topic/Greshams-law). Encyclopædia Britannica.  <br>
 [Litecoin Whitepaper](https://whitepaper.io/coin/litecoin). Litecoin Foundation.  <br>
