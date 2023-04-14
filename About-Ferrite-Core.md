@@ -8,7 +8,7 @@ _Ferrite is a new proposal to optimize the transaction speed of Bitcoin and Lite
 Common metal intended to be used as "bad money" under [Gresham's Law](https://en.wikipedia.org/wiki/Gresham%27s_law).<br>
 
 **Low value allows for cheap entry** <br>
-Ferrite is to Litecoin's silver and Bitcoin's gold. <br>
+Ferrite is the base metal to Litecoin's silver and Bitcoin's gold. <br>
 
 **Plentiful yet rare supply**<br>
 Total supply is 60.22m which is ~3x larger than Bitcoin's 21m but smaller than Litecoin's 84m.<br>
