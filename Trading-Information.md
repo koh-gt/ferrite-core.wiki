@@ -1,28 +1,29 @@
 ## Exchange list  
 
 ### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 9 Apr 2023  
+Prices last updated on 16 Apr 2023  
 |      Last price  |          Links  |
 |------------------|-----------------|
-|0.0007 6500 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0000 0433 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
+|0.0141 0000 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
+|0.0001 8800 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
 
 ### [XeggeX](https://www.xeggex.com/)  
-Prices last updated on 9 Apr 2023  
+Prices last updated on 16 Apr 2023  
 |      Last price  |          Links  |
 |------------------|-----------------|
-|0.0007 6300 USDT  |  [`FEC / USDT`](https://xeggex.com/market/FEC_USDT)  |   
-|0.0000 0789 LTC   |  [`FEC / LTC`](https://xeggex.com/market/FEC_LTC)  |  
+|0.0153 8300 USDT  |  [`FEC / USDT`](https://xeggex.com/market/FEC_USDT)  |   
+|0.0001 5626 LTC   |  [`FEC / LTC`](https://xeggex.com/market/FEC_LTC)  |  
 
 ## Economics  
 More information on [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)
 
-![20230414](https://user-images.githubusercontent.com/101822992/232024680-8b0da020-41e9-4f5a-994e-53bc97bae067.png)
+![20230416](https://user-images.githubusercontent.com/101822992/232315352-1d449f4e-d412-4238-a461-cd6cbc9bcff0.png)
 
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 04 16  <br>  |      0.0154 17 |  13 069 100.0000 0000         |         201486.32  <br> `1956.26%`  |                                        |
 |2023 04 14  <br>  |      0.0007 64 |  12 825 500.0000 0000         |           9798.68  <br> `+182.72%`  |                                        |
 |2023 04 09  <br>  |      0.0002 74 |  12 649 200.0000 0000         |           3465.88  <br> ` +75.71%`  |                                        |
 |2023 04 01  <br>  |      0.0001 59 |  12 405 600.0000 0000         |           1972.49  <br> `  +9.83%`  |                                        |
