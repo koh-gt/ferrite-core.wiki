@@ -49,13 +49,14 @@ Listing on exchanges usually requires time and effort. Some exchanges charge a l
 To better distribute Ferrite coin and increase its adoption rate, contributors donate funds for Ferrite Core listings.
 This is a list of contributors known by their usernames.
 
-| Name              | Funding round         | Date            |  Amount                  | Equivalent in USD on date |
+| Name              | Funding round         | Date            |  Amount                  | Equivalent in USD on Listing date |
 |-------------------|-----------------------|-----------------|--------------------------|---------------------------|
-| 你在等什么         | Round 1 - Under $200  | 2023 03 17      | USDT 18                  | US$18                     |
-| tkebf             | Round 1 - Under $200  | 2023 03 18      | USDT 38                  | US$38                     |
-| Anan7t            | Round 1 - Under $200  | 2023 03 19      | USDT 10                  | US$10                     |
-| Marcos_PM         | Round 1 - Under $200  | 2023 03 22      | BTC 0.00069              | US$20                     |
-| [krumblez](https://krumz.co.uk/)| Round 1 - Under $200  | 2023 03 23      | LTC 0.1075                  | US$10                     |
+| 你在等什么         | Round 1 - XeggeX (200 USDT)  | 2023 03 17      | USDT 18                  | US$18                     |
+| tkebf             | Round 1 - XeggeX (200 USDT)  | 2023 03 18      | USDT 38                  | US$38                     |
+| Anan7t            | Round 1 - XeggeX (200 USDT)  | 2023 03 19      | USDT 10                  | US$10                     |
+| Marcos_PM         | Round 1 - XeggeX (200 USDT)  | 2023 03 22      | BTC 0.00069000                  | US$20                     |
+| [krumblez](https://krumz.co.uk/)| Round 1 - XeggeX (200 USDT)  | 2023 03 23      | LTC 0.1075                  | US$10                     |
+| Kaczi Kaczi       | Round 2 - TxBit (0.1 BTC)    | 2023 03 23      | BTC 0.00404970                  | In Progress                     |
 
 
 
