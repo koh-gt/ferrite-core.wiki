@@ -56,7 +56,8 @@ This is a list of contributors known by their usernames.
 | Anan7t            | Round 1 - XeggeX (200 USDT)  | 2023 03 19      | USDT 10                  | US$10                     |
 | Marcos_PM         | Round 1 - XeggeX (200 USDT)  | 2023 03 22      | BTC 0.00069000                  | US$20                     |
 | [krumblez](https://krumz.co.uk/)| Round 1 - XeggeX (200 USDT)  | 2023 03 23      | LTC 0.1075                  | US$10                     |
-| Kaczi Kaczi       | Round 2 - TxBit (0.1 BTC)    | 2023 03 23      | BTC 0.00404970                  | In Progress                     |
+| Kaczi Kaczi       | Round 2 - TxBit (0.1 BTC)    | 2023 04 18      | BTC 0.00404970                  | In Progress                     |
+| Marcos_PM         | Round 2 - TxBit (0.1 BTC)    | 2023 04 18      | BTC 0.00099000                  | In Progress                     |
 
 
 
