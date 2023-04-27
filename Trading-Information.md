@@ -1,31 +1,26 @@
 ## Exchange list  
-
-### [BitxOnex](https://www.bitxonex.com/)  
-Prices last updated on 21 Apr 2023  
-|      Last price  |          Links  |
-|------------------|-----------------|
-|0.0068 8751 USDT  |  [`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)  |   
-|0.0001 4058 LTC   |  [`FEC / LTC`](https://www.bitxonex.com/market/fecltc)  |  
-
-### [XeggeX](https://www.xeggex.com/)  
-Prices last updated on 21 Apr 2023  
-|      Last price  |          Links  |
-|------------------|-----------------|
-|0.0046 4900 USDT  |  [`FEC / USDT`](https://xeggex.com/market/FEC_USDT)  |   
-|0.0000 5196 LTC   |  [`FEC / LTC`](https://xeggex.com/market/FEC_LTC)  |  
+Volume-weighted price: $0.003030
+| Exchange | Type |        |        |
+|----------|------|--------|--------|
+| [BitxOnex](https://www.bitxonex.com/) | FEC |[`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)|[`FEC / LTC`](https://www.bitxonex.com/market/fecltc)| 
+| [XeggeX](https://www.xeggex.com/) | FEC |[`FEC / USDT`](https://xeggex.com/market/FEC_USDT)|[`FEC / LTC`](https://xeggex.com/market/FEC_LTC)| 
+| Pancakeswap | WFEC |[BEP-20](https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D)| |
+| Uniswap | WFEC | [BEP-20](https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D) | [ARB-20](https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75)|
 
 ## Economics  
 More information on  <br>
 [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)  
 [LiveCoinWatch](https://www.livecoinwatch.com/price/Ferritecoin-FEC)  
 
+Graph as of 21 Apr 2023
 ![20230421](https://user-images.githubusercontent.com/101822992/233496689-f9fef7cf-fd41-44d4-89a4-301e6578627e.png)
 
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
-|2023 04 16  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> ` -62.25%`  |                                        |
+|2023 04 28  <br>  |      0.0030 30 |  13 370 000.0000 0000         |          40551.10  <br> ` -46.73%`  |                                        |
+|2023 04 21  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> ` -62.25%`  |                                        |
 |2023 04 16  <br>  |      0.0154 17 |  13 069 100.0000 0000         |         201486.32  <br>`+1956.26%`  |                                        |
 |2023 04 14  <br>  |      0.0007 64 |  12 825 500.0000 0000         |           9798.68  <br> `+182.72%`  |                                        |
 |2023 04 09  <br>  |      0.0002 74 |  12 649 200.0000 0000         |           3465.88  <br> ` +75.71%`  |                                        |
