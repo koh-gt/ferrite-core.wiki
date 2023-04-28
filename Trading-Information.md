@@ -11,6 +11,7 @@ Volume-weighted price: $0.003030
 More information on  <br>
 [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)  
 [LiveCoinWatch](https://www.livecoinwatch.com/price/Ferritecoin-FEC)  
+[Coincodex](https://coincodex.com/crypto/ferrite/)
 
 Graph as of 21 Apr 2023
 ![20230421](https://user-images.githubusercontent.com/101822992/233496689-f9fef7cf-fd41-44d4-89a4-301e6578627e.png)
