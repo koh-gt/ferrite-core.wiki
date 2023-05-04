@@ -12,14 +12,20 @@ More information on  <br>
 [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)  
 [LiveCoinWatch](https://www.livecoinwatch.com/price/Ferritecoin-FEC)  
 [Coincodex](https://coincodex.com/crypto/ferrite/)
+<br>
+<br>
+$$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-Graph as of 21 Apr 2023
-![20230421](https://user-images.githubusercontent.com/101822992/233496689-f9fef7cf-fd41-44d4-89a4-301e6578627e.png)
+![20230505](https://user-images.githubusercontent.com/101822992/236337104-5e9cfd36-2614-4e6d-ba7b-34748c295b74.png)
 
+$$\text{Last Updated: 5 May 2023}$$
+<br>
+<br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 04 28  <br>  |      0.0026 50 |  13 668 600.0000 0000         |          36221.79  <br> ` -10.68%`  |                                        |
 |2023 04 28  <br>  |      0.0030 30 |  13 370 000.0000 0000         |          40551.10  <br> ` -46.73%`  |                                        |
 |2023 04 21  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> ` -62.25%`  |                                        |
 |2023 04 16  <br>  |      0.0154 17 |  13 069 100.0000 0000         |         201486.32  <br>`+1956.26%`  |                                        |
