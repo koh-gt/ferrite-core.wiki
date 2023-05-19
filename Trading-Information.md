@@ -11,8 +11,8 @@ Volume-weighted price: $0.001180
 More information on  <br>
 [Coinpaprika](https://coinpaprika.com/coin/fec-ferrite/)  
 [LiveCoinWatch](https://www.livecoinwatch.com/price/Ferritecoin-FEC)  
-[Coincodex](https://coincodex.com/crypto/ferrite/)
-[CoinMarketLeague](htt[s://coinmarketleague.com/coin/feritecoin)
+[Coincodex](https://coincodex.com/crypto/ferrite/)  
+[CoinMarketLeague](https://coinmarketleague.com/coin/feritecoin)  
 <br>
 <br>
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
