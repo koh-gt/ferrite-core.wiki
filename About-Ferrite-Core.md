@@ -25,7 +25,7 @@ To create another coin with a fair start and zero [premine](https://coinmarketca
 
 **How is funding raised without a premine/instamine? What is in it for you?**<br>
 A premine/instamine is not necessary to obtain a large holding. As the first person to start this coin, I have the benefit of being the earliest to collect coins while the cost is low at an early stage.<br>
-A 1% stake in circulating supply could be obtained for $20 since Nov 2022 as of now (17 Mar 2023). When a coin is newly listed, most users will sell their coins to obtain revenue, reducing the price. A large stash can then be obtained without resorting to premining.<br>
+When a coin is newly listed, most users will sell their coins to obtain revenue, reducing the price. A large stash can then be obtained without resorting to premining.<br>
 
 ## Scalability
 _Ferrite is a decentralized digital currency that aims to provide faster, more efficient and secure transactions compared to existing cryptocurrencies. With a block size of 4MB, Ferrite is capable of processing larger amounts of transactions in less time, with an average block time of just 1 minute. Additionally, Ferrite has implemented Segregated Witness (SegWit) and Taproot technology from upstream Bitcoin development, which help to increase the efficiency and privacy of transactions. Segwit transactions that have only Segwit transaction output spending are no longer vulnerable to malleability in which OpenSSL has not enforced the exact integrity of transaction signatures. With its combination of fast transactions, large block sizes, and high levels of security and decentralization, Ferrite Coin aims to provide a valuable improvement to traditional cryptocurrencies._
@@ -37,6 +37,11 @@ _Ferrite is a decentralized digital currency that aims to provide faster, more e
 [Litecoin Whitepaper](https://whitepaper.io/coin/litecoin). Litecoin Foundation.  <br>
 ["Gresham's Law"](http://www.investopedia.com/terms/g/greshams-law.asp). Investopedia, Robert C. Kelly.  <br>
 ["Premining"](https://www.investopedia.com/terms/p/premining.asp). Investopedia, Adam Hayes. <br>
+
+## Transaction reports:
+[Ferrite20230318graphs.pdf](https://github.com/koh-gt/ferrite-core/files/11544653/Ferrite20230318graphs.pdf)
+ 
+
 
 
 ![ferrite-core-main-512px](https://user-images.githubusercontent.com/101822992/225708156-1928d279-5870-44fb-99c6-8ffa5d603ffc.png)
