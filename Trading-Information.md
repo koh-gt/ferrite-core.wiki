@@ -1,5 +1,5 @@
 ## Exchange list  
-Volume-weighted price: $0.001180
+Volume-weighted price: $0.001670
 | Exchange | Type |        |        |
 |----------|------|--------|--------|
 | [BitxOnex](https://www.bitxonex.com/) | FEC |[`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)|[`FEC / LTC`](https://www.bitxonex.com/market/fecltc)| 
@@ -17,15 +17,16 @@ More information on  <br>
 <br>
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![ferritex20230520log](https://github.com/koh-gt/ferrite-core/assets/101822992/7bff470e-958e-4516-9575-a58419a5d050)
+![20230527](https://github.com/koh-gt/ferrite-core/assets/101822992/fb05c3b2-6f51-489f-b3ff-15fc79b0a92d)
 
-$$\text{Last Updated: 20 May 2023}$$
+$$\text{Last Updated: 27 May 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 05 27  <br>  |      0.0016 70 |  14 358 300.0000 0000         |          23978.36  <br> `  +41.72%`  |                                        |
 |2023 05 20  <br>  |      0.0011 80 |  14 338 200.0000 0000         |          16919.08  <br> `  -53.29%`  | FEC added to CoinMarketLeague                                       |
 |2023 05 05  <br>  |      0.0026 50 |  13 668 600.0000 0000         |          36221.79  <br> `  -10.68%`  | wFEC listed on XeggeX                                       |
 |2023 04 28  <br>  |      0.0030 30 |  13 370 000.0000 0000         |          40551.10  <br> `  -46.73%`  | FEC added to Coincodex <br> wFEC BEP-20 and ARB-20 deployed                                     |
@@ -63,8 +64,8 @@ This is a list of contributors known by their usernames.
 | Anan7t            | Round 1 - XeggeX (200 USDT)  | 2023 03 19      | USDT 10                  | US$10                     |
 | Marcos_PM         | Round 1 - XeggeX (200 USDT)  | 2023 03 22      | BTC 0.00069000                  | US$20                     |
 | [krumblez](https://krumz.co.uk/)| Round 1 - XeggeX (200 USDT)  | 2023 03 23      | LTC 0.1075                  | US$10                     |
-| Kaczi Kaczi       | Round 2 - TxBit (0.1 BTC)    | 2023 04 18      | BTC 0.00404970                  | In Progress                     |
-| Marcos_PM         | Round 2 - TxBit (0.1 BTC)    | 2023 04 18      | BTC 0.00099000                  | In Progress                     |
+| Kaczi Kaczi       | Round 2 - (0.1 BTC)    | 2023 04 18      | BTC 0.00404970                  | In Progress                     |
+| Marcos_PM         | Round 2 - (0.1 BTC)    | 2023 04 18      | BTC 0.00099000                  | In Progress                     |
 
 
 
