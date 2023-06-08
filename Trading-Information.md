@@ -4,6 +4,7 @@ Volume-weighted price: $0.001250
 |----------|------|--------|--------|
 | [BitxOnex](https://www.bitxonex.com/) | FEC |[`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)|[`FEC / LTC`](https://www.bitxonex.com/market/fecltc)| 
 | [XeggeX](https://www.xeggex.com/) | FEC |[`FEC / USDT`](https://xeggex.com/market/FEC_USDT)|[`FEC / LTC`](https://xeggex.com/market/FEC_LTC)| 
+| [Caldera](https://caldera.trade/) | FEC (OTC) | [`FEC /`](https://discord.com/channels/1066663020257882182/1107052872736198676) [`Trading pairs`](https://caldera.trade/coins)| |
 | Pancakeswap | WFEC |[BEP-20](https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D)| |
 | Uniswap | WFEC | [BEP-20](https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D) | [ARB-20](https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75)|
 
