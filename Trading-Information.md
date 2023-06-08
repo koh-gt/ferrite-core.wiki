@@ -17,7 +17,7 @@ More information on  <br>
 <br>
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![20230527](https://github.com/koh-gt/ferrite-core/assets/101822992/fb05c3b2-6f51-489f-b3ff-15fc79b0a92d)
+![20230608](https://github.com/koh-gt/ferrite-core/assets/101822992/45c1a04f-3cbc-4ebb-9cb2-6a5be7225be5)
 
 $$\text{Last Updated: 8 Jun 2023}$$
 <br>
