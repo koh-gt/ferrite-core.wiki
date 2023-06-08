@@ -1,5 +1,5 @@
 ## Exchange list  
-Volume-weighted price: $0.001670
+Volume-weighted price: $0.001250
 | Exchange | Type |        |        |
 |----------|------|--------|--------|
 | [BitxOnex](https://www.bitxonex.com/) | FEC |[`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)|[`FEC / LTC`](https://www.bitxonex.com/market/fecltc)| 
@@ -19,13 +19,14 @@ $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
 ![20230527](https://github.com/koh-gt/ferrite-core/assets/101822992/fb05c3b2-6f51-489f-b3ff-15fc79b0a92d)
 
-$$\text{Last Updated: 27 May 2023}$$
+$$\text{Last Updated: 8 Jun 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 06 08  <br>  |      0.0012 50 |  14 570 100.0000 0000         |          18212.63  <br> `  -24.05%`  |                                        |
 |2023 05 27  <br>  |      0.0016 70 |  14 358 300.0000 0000         |          23978.36  <br> `  +41.72%`  |                                        |
 |2023 05 20  <br>  |      0.0011 80 |  14 338 200.0000 0000         |          16919.08  <br> `  -53.29%`  | FEC added to CoinMarketLeague                                       |
 |2023 05 05  <br>  |      0.0026 50 |  13 668 600.0000 0000         |          36221.79  <br> `  -10.68%`  | wFEC listed on XeggeX                                       |
