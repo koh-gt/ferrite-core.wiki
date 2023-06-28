@@ -1,5 +1,5 @@
 ## Exchange list  
-Volume-weighted price: $0.001250
+Volume-weighted price: $0.001680
 | Exchange | Type |        |        |
 |----------|------|--------|--------|
 | [BitxOnex](https://www.bitxonex.com/) | FEC |[`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)|[`FEC / LTC`](https://www.bitxonex.com/market/fecltc)| 
@@ -18,15 +18,16 @@ More information on  <br>
 <br>
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![20230608](https://github.com/koh-gt/ferrite-core/assets/101822992/45c1a04f-3cbc-4ebb-9cb2-6a5be7225be5)
+![20230629](https://github.com/koh-gt/ferrite-core/assets/101822992/1ade85d5-e4f9-41e3-be29-cfbb8c373be8)
 
-$$\text{Last Updated: 8 Jun 2023}$$
+$$\text{Last Updated: 29 Jun 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 06 29  <br>  |      0.0016 80 |  14 932 600.0000 0000         |          25086.77  <br> `  +37.74%`  | FEC added to Caldera                                 |
 |2023 06 08  <br>  |      0.0012 50 |  14 570 100.0000 0000         |          18212.63  <br> `  -24.05%`  |                                        |
 |2023 05 27  <br>  |      0.0016 70 |  14 358 300.0000 0000         |          23978.36  <br> `  +41.72%`  |                                        |
 |2023 05 20  <br>  |      0.0011 80 |  14 338 200.0000 0000         |          16919.08  <br> `  -53.29%`  | FEC added to CoinMarketLeague                                       |
