@@ -40,7 +40,7 @@ It is more secure to not reuse the same receiving address for each transaction.
 This wallet address can then be used to receive Ferrite coins from other people, or for receiving mining rewards.<br>
 You can also check the balance of an address from the [block explorer](https://explorer.ferritecoin.org).<br>
 Note that MWEB addresses are not visible in the explorer.
-For more information on how to send ferrite coins, you may skip forward to [Sending Coins]().
+For more information on how to send ferrite coins, skip forward to [Sending Coins](https://github.com/koh-gt/ferrite-core/wiki/Transaction-operations#sending-coins).
 
 ## Receiving Address types
 There are 3 common types of addresses - Legacy (P2PKH), Segwit (P2WPKH/bech32) and MWEB. Legacy-Segwit (P2SH) addresses are not used in Ferrite
