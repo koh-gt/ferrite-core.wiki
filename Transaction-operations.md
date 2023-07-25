@@ -60,7 +60,7 @@ This will generate an MWEB address as shown in the dialog box below.
 
 ![fecmweb1qqtwrrsztm87qfm7qlpdtqkfxsqkyedz8pg6qed0rm726q9u8fupdsq4saxs95vvp5dwgd3zh00fl7lnwaxuk365474w9e0ldnzdspfnu4vsp5hrs](https://github.com/koh-gt/ferrite-core/assets/101822992/c3cc66ac-949e-4e17-ad08-cc9d64a10c16)
 
-You may now copy your MWEB address from the Copy Address button in the lower left corner. More details about sharing your receiving address can be [found above](https://github.com/koh-gt/ferrite-core/wiki/Transaction-operations/share-your-receiving-address).
+You may now copy your MWEB address from the Copy Address button in the lower left corner. More details about sharing your receiving address can be [found above](https://github.com/koh-gt/ferrite-core/wiki/Transaction-operations#share-your-receiving-address).
 
 For improved privacy and anonymity, an MWEB address moves coins into the MWEB extension blocks which obfuscates the identity of the receiver.
 This is done by multiple techniques such as combining transactions. By protecting the confidentiality of transactions, MWEB serves to improve the fungibility of Ferrite. MWEB was first launched on Litecoin.
