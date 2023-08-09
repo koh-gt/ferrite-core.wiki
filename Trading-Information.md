@@ -1,8 +1,7 @@
 ## Exchange list  
-Volume-weighted price: $0.002080
+Volume-weighted price: $0.002925
 | Exchange | Type |        |        |
 |----------|------|--------|--------|
-| [BitxOnex](https://www.bitxonex.com/) | FEC |[`FEC / USDT`](https://www.bitxonex.com/market/fecusdt)|[`FEC / LTC`](https://www.bitxonex.com/market/fecltc)| 
 | [XeggeX](https://www.xeggex.com/) | FEC |[`FEC / USDT`](https://xeggex.com/market/FEC_USDT)|[`FEC / LTC`](https://xeggex.com/market/FEC_LTC)| 
 | [Caldera](https://caldera.trade/) | FEC (OTC) | [`FEC /`](https://discord.com/channels/1066663020257882182/1107052872736198676) [`Trading pairs`](https://caldera.trade/coins)| |
 | Pancakeswap | WFEC |[BEP-20](https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D)| |
@@ -18,26 +17,28 @@ More information on  <br>
 <br>
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![20230718](https://github.com/koh-gt/ferrite-core/assets/101822992/540780e2-9b18-467c-8693-375c19f29877)
+![ferritex20230810log](https://github.com/koh-gt/ferrite-core/assets/101822992/55cd827b-5634-49db-9373-92a0bb2a7c52)
 
-$$\text{Last Updated: 18 Jul 2023}$$
+
+$$\text{Last Updated: 10 Aug 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
-|2023 07 18  <br>  |      0.0020 80 |  15 030 900.0000 0000         |          31264.27  <br> `  +24.62%`  |                                       |
+|2023 08 10  <br>  |      0.0029 25 |  15 091 300.0000 0000         |          44142.05  <br> `  +41.19%`  | FEC Mac OS wallet ready                                   |
+|2023 07 18  <br>  |      0.0020 80 |  15 030 900.0000 0000         |          31264.27  <br> `  +24.62%`  | BitxOnex exit scam                                      |
 |2023 06 29  <br>  |      0.0016 80 |  14 932 600.0000 0000         |          25086.77  <br> `  +37.74%`  | FEC added to Caldera                                 |
 |2023 06 08  <br>  |      0.0012 50 |  14 570 100.0000 0000         |          18212.63  <br> `  -24.05%`  |                                        |
 |2023 05 27  <br>  |      0.0016 70 |  14 358 300.0000 0000         |          23978.36  <br> `  +41.72%`  |                                        |
 |2023 05 20  <br>  |      0.0011 80 |  14 338 200.0000 0000         |          16919.08  <br> `  -53.29%`  | FEC added to CoinMarketLeague                                       |
 |2023 05 05  <br>  |      0.0026 50 |  13 668 600.0000 0000         |          36221.79  <br> `  -10.68%`  | wFEC listed on XeggeX                                       |
-|2023 04 28  <br>  |      0.0030 30 |  13 370 000.0000 0000         |          40551.10  <br> `  -46.73%`  | FEC added to Coincodex <br> wFEC BEP-20 and ARB-20 deployed                                     |
-|2023 04 21  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> `  -62.25%`  | FEC added to LiveCoinWatch                                       |
+|2023 04 28  <br>  |      0.0030 30 |  13 370 000.0000 0000         |          40551.10  <br> `  -46.73%`  | FEC added to Coincodex <br> wFEC launch BEP-20 and ARB-20 deployed                                     |
+|2023 04 21  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> `  -62.25%`  | FEC added to LiveCoinWatch                                      |
 |2023 04 16  <br>  |      0.0154 17 |  13 069 100.0000 0000         |         201486.32  <br> `+1956.26%`  |                                        |
-|2023 04 14  <br>  |      0.0007 64 |  12 825 500.0000 0000         |           9798.68  <br> ` +182.72%`  |                                        |
-|2023 04 09  <br>  |      0.0002 74 |  12 649 200.0000 0000         |           3465.88  <br> `  +75.71%`  |                                        |
+|2023 04 14  <br>  |      0.0007 64 |  12 825 500.0000 0000         |           9798.68  <br> ` +182.72%`  | Ferrite Core v3 update                                 |
+|2023 04 09  <br>  |      0.0002 74 |  12 649 200.0000 0000         |           3465.88  <br> `  +75.71%`  | FEC DGW hardfork planned at h250000                                        |
 |2023 04 01  <br>  |      0.0001 59 |  12 405 600.0000 0000         |           1972.49  <br> `   +9.83%`  |                                        |
 |2023 03 26  <br>  |      0.0001 47 |  12 217 400.0000 0000         |           1795.96  <br> `  +10.00%`  |                                        |
 |2023 03 18  <br>  |      0.0001 37 |  11 917 500.0000 0000         |           1632.70  <br> `  -30.62%`  | FEC listed on XeggeX                       |
@@ -45,9 +46,9 @@ $$\text{Last Updated: 18 Jul 2023}$$
 |2023 03 04  <br>  |      0.0001 35 |  10 219 800.0000 0000         |           1379.67  <br> `   -5.81%`  |                                         |
 |2023 02 27  <br>  |      0.0001 50 |   9 764 600.0000 0000         |           1464.79  <br> `  -36.24%`  |                                        |
 |2023 02 22  <br>  |      0.0002 50 |   9 188 900.0000 0000         |           2297.23  <br> `  +52.59%`  | FEC added to Coinpaprika                                       |
-|2023 02 14  <br>  |      0.0001 80 |   8 363 600.0000 0000         |           1505.45  <br> `  -55.56%`  |                                        |
+|2023 02 14  <br>  |      0.0001 80 |   8 363 600.0000 0000         |           1505.45  <br> `  -55.56%`  | FerriteCore v2 build update                                       |
 |2023 02 11  <br>  |      0.0004 20 |   8 065 900.0000 0000         |           3387.68  <br> `  -14.50%`  |                                        |
-|2023 02 08  <br>  |      0.0005 10 |   7 769 100.0000 0000         |           3962.24  <br> `  -23.56%`  | Coins stolen by SnowflakeX exit scam   |
+|2023 02 08  <br>  |      0.0005 10 |   7 769 100.0000 0000         |           3962.24  <br> `  -23.56%`  | SnowflakeX exit scam                  |
 |2023 02 02  <br>  |      0.0007 20 |   7 198 900.0000 0000         |           5183.21  <br> `  +90.91%`  |                                        |
 |2023 01 30  <br>  |      0.0004 00 |   6 787 500.0000 0000         |           2715.00  <br> ` +115.86%`  |                                        |
 |2023 01 25  <br>  |      0.0002 00 |   6 288 700.0000 0000         |           1257.74  <br> `  -10.90%`  | FEC listed on BitxOnex                     |
@@ -70,8 +71,6 @@ This is a list of contributors known by their usernames.
 | [krumblez](https://krumz.co.uk/)| Round 1 - XeggeX (200 USDT)  | 2023 03 23      | LTC 0.1075                  | US$10                     |
 | Kaczi Kaczi       | Round 2 - (0.1 BTC)    | 2023 04 18      | BTC 0.00404970                  | In Progress                     |
 | Marcos_PM         | Round 2 - (0.1 BTC)    | 2023 04 18      | BTC 0.00099000                  | In Progress                     |
-
-
 
 ### Extras  
 `SnowflakeX, a platform once bright,`<br>
