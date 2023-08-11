@@ -12,7 +12,9 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[Bitoreum Pool](https://pool.bitoreum.org/)|`stratum+tcp://eu.pool.bitoreum.org:4417`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|United States|
 |[Bowserlab Pool](https://bowserlab.ddns.net:8080/)|`stratum+tcp://bowserlab.ddns.net:3433`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|United States|
 |[coinXpool](https://coinxpool.com/)|`stratum+tcp://eu.coinXpool.com:5672`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.10%|180 min|0.001  |Germany|
+|[Deadcoin Pool](https://pool.deadcoin.club/dashboard)|`stratum.deadcoin.club:17502`|YOUR_WALLET_<br>ADDRESS_HERE|1.00%|  |10 |   |
 |[Phalanxmine](https://pool.phalanxmine.com/)|`stratum+tcp://eu-stratum.phalanxmine.com:3450`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.1  |EU|
+|[PoolMz Pool](https://poolmz.online/)|`stratum+tcp://serveo.net:3251`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|180 min|1 |   |
 |[pools.win Pool](https://pools.win/)|`stratum+tcp://pool.pools.win:3433`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |United States|
 |[SPOOLS](https://spools.online/)|`stratum+tcp://spools.online:3485`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US EU Asia|
 |[WsdPool](https://wsdpool.online/)|`stratum+tcp://serveo.net:8070`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|480 min|25  |US EU Asia|
