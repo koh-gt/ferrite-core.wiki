@@ -13,6 +13,7 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 |[Bowserlab Pool](https://bowserlab.ddns.net:8080/)|`stratum+tcp://bowserlab.ddns.net:3433`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001|United States|
 |[coinXpool](https://coinxpool.com/)|`stratum+tcp://eu.coinXpool.com:5672`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.10%|180 min|0.001  |Germany|
 |[Deadcoin Pool](https://pool.deadcoin.club/dashboard)|`stratum.deadcoin.club:17502`|YOUR_WALLET_<br>ADDRESS_HERE|1.00%|  |10 |   |
+|[Lucky Dog Pool](https://luckydogpool.com/)|`stratum+tcp://luckydogpool.com:7061`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US East|
 |[Phalanxmine](https://pool.phalanxmine.com/)|`stratum+tcp://eu-stratum.phalanxmine.com:3450`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.1  |EU|
 |[PoolMz Pool](https://poolmz.online/)|`stratum+tcp://serveo.net:3251`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|180 min|1 |   |
 |[pools.win Pool](https://pools.win/)|`stratum+tcp://pool.pools.win:3433`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|0.50%|120 min|0.001  |United States|
@@ -37,7 +38,6 @@ Choose a pool that has the lowest latency to your mining location. This can redu
 ## Updating/temporarily offline pools
 | Pool                | Stratum link      | Username | Password | Fees        | Payout Time  |Minimum <br>Payout| Location |
 |-----------------------------|-------------------|----------|----------|-------------|----------|----------|----------|
-|[Lucky Dog Pool](https://luckydogpool.com/)|`stratum+tcp://luckydogpool.com:7061`|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|1.00%|60 min|0.001  |US East|
 |[ngrok](https://poolmzserveo.ngrok.io/)|??|YOUR_WALLET_<br>ADDRESS_HERE|c=FEC|??|?? min|??  |US|
 
 ## Offline pools
