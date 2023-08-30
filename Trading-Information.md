@@ -1,5 +1,5 @@
 ## Exchange list  
-Volume-weighted price: $0.002925
+Volume-weighted price: $0.002699
 | Exchange | Type |        |        |
 |----------|------|--------|--------|
 | [XeggeX](https://www.xeggex.com/) | FEC |[`FEC / USDT`](https://xeggex.com/market/FEC_USDT)|[`FEC / LTC`](https://xeggex.com/market/FEC_LTC)| 
@@ -17,16 +17,17 @@ More information on  <br>
 <br>
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![ferritex20230810log](https://github.com/koh-gt/ferrite-core/assets/101822992/55cd827b-5634-49db-9373-92a0bb2a7c52)
+![ferritex20230831log](https://github.com/koh-gt/ferrite-core/assets/101822992/9c3b7a53-5bde-4e19-b3c7-7b08a1a6ddcb)
 
 
-$$\text{Last Updated: 10 Aug 2023}$$
+$$\text{Last Updated: 31 Aug 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 08 31  <br>  |      0.0026 99 |  15 151 400.0000 0000         |          40893.63  <br> `   -7.36%`  | FEXT mainnet launch                                  |
 |2023 08 10  <br>  |      0.0029 25 |  15 091 300.0000 0000         |          44142.05  <br> `  +41.19%`  | FEC Mac OS wallet ready                                   |
 |2023 07 18  <br>  |      0.0020 80 |  15 030 900.0000 0000         |          31264.27  <br> `  +24.62%`  | BitxOnex exit scam                                      |
 |2023 06 29  <br>  |      0.0016 80 |  14 932 600.0000 0000         |          25086.77  <br> `  +37.74%`  | FEC added to Caldera                                 |
