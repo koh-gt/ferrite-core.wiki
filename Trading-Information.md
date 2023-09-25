@@ -1,11 +1,20 @@
 ## Exchange list  
 Volume-weighted price: $0.002699
-| Exchange | Type |        |        |
-|----------|------|--------|--------|
-| [XeggeX](https://www.xeggex.com/) | FEC |[`FEC / USDT`](https://xeggex.com/market/FEC_USDT)|[`FEC / LTC`](https://xeggex.com/market/FEC_LTC)| 
-| [Caldera](https://caldera.trade/) | FEC (OTC) | [`FEC /`](https://discord.com/channels/1066663020257882182/1107052872736198676) [`Trading pairs`](https://caldera.trade/coins)| |
-| Pancakeswap | WFEC |[BEP-20](https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D)| |
-| Uniswap | WFEC | [BEP-20](https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D) | [ARB-20](https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75)|
+| | Exchange | Trading pairs | 
+|-|----------|---------------|
+|<a href="https://xeggex.com/asset/FEC" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/591268c9-11ef-4348-8044-efa5768a295f" /></a>| [**XeggeX**](https://xeggex.com/asset/FEC) | | 
+|<a href="https://github.com/koh-gt/ferrite-core/" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/c2663da2-f1db-40ec-8949-43bbe0df00e7" /></a>| [**NonKYC**](https://nonkyc.io/asset/FEC) | | 
+|<a href="https://discord.com/channels/859575137560297533/859831040213909554" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/a7b0aa81-e337-43f3-82b9-72dca10e4d0b" /></a>| [**Caldera**](https://discord.com/channels/859575137560297533/859831040213909554)| | 
+|<a href="https://github.com/koh-gt/ferrite-core/" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/c61b8ac4-1a66-4c5c-8f84-91968a0f99d9" /></a>| | | 
+|<a href="https://github.com/koh-gt/ferrite-core/" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/daa7590e-4c14-4649-8114-8561103ad38b" /></a>| | | 
+
+| <p align=center>[![xeggex](https://github.com/koh-gt/ferrite-core/assets/101822992/0ea4401f-f232-49ef-a715-6bc6facf4294)]()</p> |  | Exchange | [FEC/USDT](https://xeggex.com/market/FEC_USDT)<br>[FEC/LTC](https://xeggex.com/market/FEC_LTC) | 
+
+| <p align=center>[![caldera-trade32](https://github.com/koh-gt/ferrite-core/assets/101822992/95c8dee8-3d16-4cc5-8726-5c567b6e0755)]()</p>|  | OTC | [FEC](https://discord.com/channels/1066663020257882182/1107052872736198676)<br>[ Available trading pairs](https://caldera.trade/coins)|
+
+| <p align=center>![pancakeswap32](https://github.com/koh-gt/ferrite-core/assets/101822992/b1a4cbaf-2de7-4e06-806c-5aa775cb74b4)</p> | Pancakeswap | WFEC |[BEP-20](https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D)| |
+
+| <p align=center>![uniswap32](https://github.com/koh-gt/ferrite-core/assets/101822992/20792bb0-6d46-48ab-b0ca-73a29e357216)</p> | Uniswap | WFEC | [BEP-20](https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D) <br> [ARB-20](https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75)|
 
 ## Economics  
 More information on  <br>
