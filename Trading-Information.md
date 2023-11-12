@@ -1,5 +1,5 @@
 ## Exchange list  
-Volume-weighted price: $0.002270
+Volume-weighted price: $0.001289
 | CEX | Trading pairs | 
 |-----|---------------|
 |<a href="https://xeggex.com/asset/FEC" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/591268c9-11ef-4348-8044-efa5768a295f" /><br><b>XeggeX</b></a>| <a href="https://xeggex.com/market/FEC_LTC" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/603f8179-f71a-412e-85fa-b6dc2ccdfc32" /><b>FEC/LTC</b></a> <a href="https://xeggex.com/market/FEC_USDT" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/4ff402c8-dcb6-43cf-b6aa-85bf7b08d218" /><b>FEC/USDT</b></a> | 
@@ -44,16 +44,17 @@ This is a list of contributors known by their usernames.
 
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![ferritex20230927log](https://github.com/koh-gt/ferrite-core/assets/101822992/3fc2dea4-10ab-40dd-a415-2101a93fbb5a)
+![20231113](https://github.com/koh-gt/ferrite-core/assets/101822992/2152f992-0250-4748-9baf-86cd95ff2692)
 
 
-$$\text{Last Updated: 27 Sep 2023}$$
+$$\text{Last Updated: 13 Nov 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 11 13  <br>  |      0.0012 89 |  15 339 500.0000 0000         |          19772.62  <br> `  -43.00%`  |                                       |   
 |2023 09 27  <br>  |      0.0022 70 |  15 281 100.0000 0000         |          34688.10  <br> `  -15.17%`  | FEC listed on NonKYC <br> wFEC-BEP20, wFEC-ARB20 listed on NonKYC                                  |
 |2023 08 31  <br>  |      0.0026 99 |  15 151 400.0000 0000         |          40893.63  <br> `   -7.36%`  | FEXT mainnet launch                                  |
 |2023 08 10  <br>  |      0.0029 25 |  15 091 300.0000 0000         |          44142.05  <br> `  +41.19%`  | FEC Mac OS wallet ready                                   |
