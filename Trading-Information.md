@@ -54,7 +54,7 @@ $$\text{Last Updated: 28 Nov 2023}$$
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
-|2023 11 28  <br>  |      0.0067 13 |  15 397 400.0000 0000         |         103362.75  <br> ` +422.76%`  | 1 year anniversary, Ferrite Forum launch                                      | 
+|2023 11 28  <br>  |      0.0067 13 |  15 397 400.0000 0000         |         103362.75  <br> ` +422.76%`  | 1 year anniversary, [Ferrite Forum](https://ferritecoin.org:52443) launch                                      | 
 |2023 11 13  <br>  |      0.0012 89 |  15 339 500.0000 0000         |          19772.62  <br> `  -43.00%`  |                                       |   
 |2023 09 27  <br>  |      0.0022 70 |  15 281 100.0000 0000         |          34688.10  <br> `  -15.17%`  | FEC listed on NonKYC <br> wFEC-BEP20, wFEC-ARB20 listed on NonKYC                                  |
 |2023 08 31  <br>  |      0.0026 99 |  15 151 400.0000 0000         |          40893.63  <br> `   -7.36%`  | FEXT mainnet launch                                  |
