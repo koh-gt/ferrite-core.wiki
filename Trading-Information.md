@@ -11,15 +11,16 @@ Volume-weighted price: $0.006713
 | DEX | Blockchain | Trading pair |
 |-----|----------|---------------|
 |<a href="https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/c61b8ac4-1a66-4c5c-8f84-91968a0f99d9" /><br><b>Pancakeswap</b></a> | <a href="https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/80c46276-734e-4cc0-9c58-bb75ec0ebe46" /><br><b>BEP-20</b></a> | <a href="https://pancakeswap.finance/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/b14240c7-8507-4cb1-8024-ed136443e6a4" /><br><b>FEC-BEP20</b></a> | 
-|<a href="https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/daa7590e-4c14-4649-8114-8561103ad38b" /><br><b>Uniswap</b></a> | <a href="https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/f5103bdd-15ee-41fa-97c1-2876dc3be81a" /><br><b>ARB-20</b></a> | <a href="https://app.uniswap.org/#/swap?outputCurrency=0x09bf659Db25522bc9c367163966f35ac268e5b75" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/6cd97351-1214-44d9-9efa-e2c85b8e8b01" /><br><b>FEC-ARB20</b></a> | 
+|<a href="https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/daa7590e-4c14-4649-8114-8561103ad38b" /><br><b>Uniswap</b></a> | <a href="https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/80c46276-734e-4cc0-9c58-bb75ec0ebe46" /><br><b>BEP-20</b></a> | <a href="https://app.uniswap.org/#/swap?outputCurrency=0xA846ab3673dfb3d27F81EcFe5BcA79c06120eE6D" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/b14240c7-8507-4cb1-8024-ed136443e6a4" /><br><b>FEC-BEP20</b></a> | 
 
 ## Economics  
-More information on  <br>
-## Trading information links
+Mainnet Ferrite coin  <br>
 | <a href="https://coinpaprika.com/coin/fec-ferrite"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/coinpaprika.png"></a> [CoinPaprika](https://coinpaprika.com/coin/fec-ferrite/) | <a href="https://www.livecoinwatch.com/price/Ferritecoin-FEC"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/livecoinwatch.png"></a> [LiveCoinWatch](https://www.livecoinwatch.com/price/Ferritecoin-FEC)  |  <a href="https://coincodex.com/crypto/ferrite/"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/coincodex.png"></a> [Coincodex](https://coincodex.com/crypto/ferrite/) |
 |-|-|-|
 | <a href="https://coinmarketleague.com/coin/feritecoin"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/coinmarketleague.svg"></a> [**CoinMarketLeague**](https://coinmarketleague.com/coin/feritecoin) | <a href="https://coincheckup.com/coins/ferrite"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/coincheckup.png"></a> [**CoinCheckup**](https://coincheckup.com/coins/ferrite) | <a href="https://blockspot.io/coin/ferrite/"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/blockspot.png"></a> [**Blockspot**](https://blockspot.io/coin/ferrite/) |
 
+Wrapped Ferrite token <br>
+`WIP`
 
 
 ## Exchange listing contributors
@@ -37,6 +38,8 @@ This is a list of contributors known by their usernames.
 | Kaczi Kaczi       | Round 2 - NonKYC (300 USDT)  | 2023 04 18      | BTC 0.00404970                  | US$106                     |
 | Marcos_PM         | Round 2 - NonKYC (300 USDT)  | 2023 04 18      | BTC 0.00099000                  | US$26                    |
 | Defract           | Round 2 - NonKYC (300 USDT)  | 2023 09 23      | USDT 100                        | US$100                   | 
+| [koh-gt](https://github.com/koh-gt) | Round 3 - Bimex (400 USDT)  | 2023 12 09       |  USDT 200                | US$200                   |
+| otonadev          | Round 3 - Bimex (400 USDT)  | 2023 12 10       |  USDT 200                       | US$200                   |
 
 
 <br>
@@ -44,18 +47,18 @@ This is a list of contributors known by their usernames.
 
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![20231128](https://github.com/koh-gt/ferrite-core/assets/101822992/75db1868-0c18-413f-9568-2852c9ee429a)
+![20231210](https://github.com/koh-gt/ferrite-core/assets/101822992/f0dc8c0b-15d8-4a6b-b8c9-8a30cca3d1df)
 
-
-$$\text{Last Updated: 28 Nov 2023}$$
+$$\text{Last Updated: 10 Dec 2023}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2023 12 10  <br>  |      0.0063 26 |  15 460 100.0000 0000         |          97800.59  <br> `   -5.38%`  |                                                            | 
 |2023 11 28  <br>  |      0.0067 13 |  15 397 400.0000 0000         |         103362.75  <br> ` +422.76%`  | 1 year anniversary, [Ferrite Forum](https://ferritecoin.org:52443) launch                                      | 
-|2023 11 13  <br>  |      0.0012 89 |  15 339 500.0000 0000         |          19772.62  <br> `  -43.00%`  |                                       |   
+|2023 11 13  <br>  |      0.0012 89 |  15 339 500.0000 0000         |          19772.62  <br> `  -43.00%`  | NonKYC delist                                      |   
 |2023 09 27  <br>  |      0.0022 70 |  15 281 100.0000 0000         |          34688.10  <br> `  -15.17%`  | FEC listed on NonKYC <br> wFEC-BEP20, wFEC-ARB20 listed on NonKYC                                  |
 |2023 08 31  <br>  |      0.0026 99 |  15 151 400.0000 0000         |          40893.63  <br> `   -7.36%`  | FEXT mainnet launch                                  |
 |2023 08 10  <br>  |      0.0029 25 |  15 091 300.0000 0000         |          44142.05  <br> `  +41.19%`  | FEC Mac OS wallet ready                                   |
