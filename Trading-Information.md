@@ -1,8 +1,9 @@
 ## Exchange list  
-Volume-weighted price: $0.006713
-| CEX | Trading pairs | 
-|-----|---------------|
-|<a href="https://xeggex.com/asset/FEC" target="_blank"><img width=48 src="https://github.com/koh-gt/ferrite-core/assets/101822992/591268c9-11ef-4348-8044-efa5768a295f" /><br><b>XeggeX</b></a>| <a href="https://xeggex.com/market/FEC_LTC" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/603f8179-f71a-412e-85fa-b6dc2ccdfc32" /><b>FEC/LTC</b></a> <a href="https://xeggex.com/market/FEC_USDT" target="_blank"><img width=64 src="https://github.com/koh-gt/ferrite-core/assets/101822992/4ff402c8-dcb6-43cf-b6aa-85bf7b08d218" /><b>FEC/USDT</b></a> | 
+Volume-weighted price: $0.003625
+| Exchange | Trading pairs | Networks/Bridge support | Listing date |
+|--|----|---|---|
+|<a href="https://xeggex.com/asset/FEC"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/xeggex.png"></a> <a href="https://xeggex.com/asset/FEC" target="_blank"><br><b>XeggeX</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-ltc.png">](https://xeggex.com/market/FEC_LTC)<a href="https://xeggex.com/market/FEC_LTC" target="_blank"><b>FEC/LTC</b></a> [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://xeggex.com/market/FEC_USDT)<a href="https://xeggex.com/market/FEC_USDT" target="_blank"><b>FEC/USDT</b></a> | <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/wfec-bep20.png"></a> | 2023 03 18 |
+|<a href="https://bimex.live/trade/index/market/fec_usdt/"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/bimex.png"></a> <a href="https://bimex.live/trade/index/market/fec_usdt/" target="_blank"><br><b>Bimex</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://bimex.live/trade/index/market/fec_usdt/)<a href="https://bimex.live/trade/index/market/fec_usdt/" target="_blank"><b>FEC/USDT</b></a>| <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/wfec-bep20.png"></a> | 2023 12 13 |
 
 | OTC | Trading pairs |
 |-----|---------------|
@@ -47,15 +48,16 @@ This is a list of contributors known by their usernames.
 
 $$\text{Graph of } ln( \text{FEC/USDT} ) \text{ against Time}$$
 
-![20231210](https://github.com/koh-gt/ferrite-core/assets/101822992/f0dc8c0b-15d8-4a6b-b8c9-8a30cca3d1df)
+![20240301](https://github.com/koh-gt/ferrite-core/assets/101822992/6c5f3871-e703-410c-80ca-d3ee262768bc)
 
-$$\text{Last Updated: 10 Dec 2023}$$
+$$\text{Last Updated: 1 Mar 2024}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2024 03 01  <br>  |      0.0036 25 |  15 701 800.0000 0000         |          56919.03  <br> `  -41.80%`  | FEC listed on Bimex, Coinhana collaboration                                                           | 
 |2023 12 10  <br>  |      0.0063 26 |  15 460 100.0000 0000         |          97800.59  <br> `   -5.38%`  |                                                            | 
 |2023 11 28  <br>  |      0.0067 13 |  15 397 400.0000 0000         |         103362.75  <br> ` +422.76%`  | 1 year anniversary, [Ferrite Forum](https://ferritecoin.org:52443) launch                                      | 
 |2023 11 13  <br>  |      0.0012 89 |  15 339 500.0000 0000         |          19772.62  <br> `  -43.00%`  | NonKYC delist                                      |   
