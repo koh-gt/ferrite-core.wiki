@@ -1,9 +1,8 @@
 ## Exchange list  
-Volume-weighted price: $0.002284
+Volume-weighted price: $0.001258
 | Exchange | Trading pairs | Networks/Bridge support | Listing date |
 |--|----|---|---|
 |<a href="https://xeggex.com/asset/FEC"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/xeggex.png"></a> <a href="https://xeggex.com/asset/FEC" target="_blank"><br><b>XeggeX</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-ltc.png">](https://xeggex.com/market/FEC_LTC)<a href="https://xeggex.com/market/FEC_LTC" target="_blank"><b>FEC/LTC</b></a> [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://xeggex.com/market/FEC_USDT)<a href="https://xeggex.com/market/FEC_USDT" target="_blank"><b>FEC/USDT</b></a> | <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/wfec-bep20.png"></a> | 2023 03 18 |
-|<a href="https://bimex.live/trade/index/market/fec_usdt/"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/bimex.png"></a> <a href="https://bimex.live/trade/index/market/fec_usdt/" target="_blank"><br><b>Bimex</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://bimex.live/trade/index/market/fec_usdt/)<a href="https://bimex.live/trade/index/market/fec_usdt/" target="_blank"><b>FEC/USDT</b></a>| <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/wfec-bep20.png"></a> | 2023 12 13 |
 
 | OTC | Trading pairs |
 |-----|---------------|
@@ -49,15 +48,16 @@ This is a list of contributors known by their usernames.
 
 $$\text{Graph of } \text{FEC/USDT} \text{ against Time}$$
 
-![20240507](https://github.com/koh-gt/ferrite-core/assets/101822992/1db6612f-f647-42be-812f-fdd9a49b1520)
+![20240819](https://github.com/user-attachments/assets/9a3621ea-dccd-4209-9a41-e5551df9ec48)
 
-$$\text{Last Updated: 5 Jul 2024}$$
+$$\text{Last Updated: 19 Aug 2024}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2024 08 19  <br>  |      0.0012 58 |  17 844 600.0000 0000         |          22448.51  <br> `  -40.58%`  | Bimex exit scam                                                   | 
 |2024 07 05  <br>  |      0.0022 84 |  16 541 600.0000 0000         |          37781.01  <br> `  -33.62%`  | FEC added to Coinranking and Coincu                                                   | 
 |2024 03 01  <br>  |      0.0036 25 |  15 701 800.0000 0000         |          56919.03  <br> `  -41.80%`  | FEC listed on Bimex, Coinhana collaboration                                                           | 
 |2023 12 10  <br>  |      0.0063 26 |  15 460 100.0000 0000         |          97800.59  <br> `   -5.38%`  |                                                            | 
