@@ -27,6 +27,9 @@ In terms of scalability, Ferrite aims to provide faster, more efficient, and sec
 ## Difficulty algorithm hardfork
 Ferrite will be undergoing a switch in Difficulty Adjustment Algorithm (DAA) at a certain block height, reflected in the hardfork version `v3.0.0` launched on 13 Apr 2023. Late upgraders will not lose their coins; their coins on the Ferrite chain will be spendable once they port their wallet to any wallet newer than `v3.0.0`.
 
+![hard_fork](https://github.com/user-attachments/assets/26c98114-3d82-4006-ab59-32eb21ddc3d9)
+
+
 
 ## References:
 [Gresham's law – economics](http://www.britannica.com/topic/Greshams-law). Encyclopædia Britannica.  <br>
