@@ -48,16 +48,27 @@ This is a list of contributors known by their usernames.
 
 $$\text{Graph of } \text{FEC/USDT} \text{ against Time}$$
 
-![20240819](https://github.com/user-attachments/assets/9a3621ea-dccd-4209-9a41-e5551df9ec48)
+![20250308](https://github.com/user-attachments/assets/07119e71-499f-42d1-9dce-ff4d9a816189)
 
-$$\text{Last Updated: 19 Aug 2024}$$
+$$\text{Last Updated: 8 Mar 2025}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
-|2024 10 05  <br>  |      0.0004 84 |  21 000 000.0000 0000         |          10164.00  <br> `  -12.98%`  | Mobile app launch, FEXT Web launch                                                 | 
+|2025 03 08  <br>  |      0.0002 27 |  31 000 000.0000 0000         |           7037.00  <br> `  -53.86%`  | XeggeX FEC trading reopens               |
+|2025 02 28  <br>  | *    0.0005 00 |  30 500 000.0000 0000         |          15250.00  <br> `   +1.29%`  | [L2 Web Wallet](https://ferritecoin.org/wallet_advanced) launch                                                 | 
+|2025 02 22  <br>  | *    0.0005 00 |  30 110 700.0000 0000         |          15055.35  <br> `   +3.83%`  | First halving                                                 | 
+|2025 02 14  <br>  | *    0.0005 00 |  29 000 000.0000 0000         |          14500.00  <br> `   +6.27%`  |                                                  | 
+|2025 02 07  <br>  | *    0.0004 88 |  28 000 000.0000 0000         |          13644.00  <br> `  -18.64%`  | [XeggeX Telegram](https://x.com/xeggex/status/1886347642281574564) hack                                                | 
+|2025 01 28  <br>  |      0.0006 22 |  27 000 000.0000 0000         |          16794.00  <br> `  -36.36%`  |                                                  | 
+|2025 01 19  <br>  |      0.0010 15 |  26 000 000.0000 0000         |          26390.00  <br> `  -47.27%`  | Ferrite Classic launch                                                | 
+|2025 01 11  <br>  |      0.0020 02 |  25 000 000.0000 0000         |          50050.00  <br> ` +107.92%`  | FEC DGW hardfork at height 250000 active                                                | 
+|2024 12 09  <br>  |      0.0010 03 |  24 000 000.0000 0000         |          24072.00  <br> `  +18.26%`  | 2nd year anniversary, [Web Wallet](https://ferritecoin.org/wallet) launch                                                | 
+|2024 11 15  <br>  |      0.0008 85 |  23 000 000.0000 0000         |          20355.00  <br> `  +57.89%`  |                                               | 
+|2024 10 28  <br>  |      0.0005 86 |  22 000 000.0000 0000         |          12892.00  <br> `  +26.84%`  | [Faucet](https://ferritecoin.org/faucet) launch, FEXT multilanguage support                                                | 
+|2024 10 05  <br>  |      0.0004 84 |  21 000 000.0000 0000         |          10164.00  <br> `  -12.98%`  | Mobile app launch, [FEXT Web](https://ferritecoin.org/fext) launch                                                 | 
 |2024 09 16  <br>  |      0.0005 84 |  20 000 000.0000 0000         |          11680.00  <br> `  -24.57%`  |                                                  | 
 |2024 09 03  <br>  |      0.0008 15 |  19 000 000.0000 0000         |          15485.00  <br> `  -45.27%`  |                                                  | 
 |2024 08 21  <br>  |      0.0015 72 |  18 000 000.0000 0000         |          28296.00  <br> `  +26.05%`  |                                                  | 
