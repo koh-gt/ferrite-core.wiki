@@ -1,5 +1,5 @@
 ## Exchange list  
-Volume-weighted price: $0.001258
+Volume-weighted price: $0.000227
 | Exchange | Trading pairs | Networks/Bridge support | Listing date |
 |--|----|---|---|
 |<a href="https://xeggex.com/asset/FEC"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/xeggex.png"></a> <a href="https://xeggex.com/asset/FEC" target="_blank"><br><b>XeggeX</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-ltc.png">](https://xeggex.com/market/FEC_LTC)<a href="https://xeggex.com/market/FEC_LTC" target="_blank"><b>FEC/LTC</b></a> [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://xeggex.com/market/FEC_USDT)<a href="https://xeggex.com/market/FEC_USDT" target="_blank"><b>FEC/USDT</b></a> | <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/wfec-bep20.png"></a> | 2023 03 18 |
@@ -58,10 +58,10 @@ $$\text{Last Updated: 8 Mar 2025}$$
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
 |2025 03 08  <br>  |      0.0002 27 |  31 000 000.0000 0000         |           7037.00  <br> `  -53.86%`  | XeggeX FEC trading reopens               |
-|2025 02 28  <br>  | *    0.0005 00 |  30 500 000.0000 0000         |          15250.00  <br> `   +1.29%`  | [L2 Web Wallet](https://ferritecoin.org/wallet_advanced) launch                                                 | 
-|2025 02 22  <br>  | *    0.0005 00 |  30 110 700.0000 0000         |          15055.35  <br> `   +3.83%`  | First halving                                                 | 
-|2025 02 14  <br>  | *    0.0005 00 |  29 000 000.0000 0000         |          14500.00  <br> `   +6.27%`  |                                                  | 
-|2025 02 07  <br>  | *    0.0004 88 |  28 000 000.0000 0000         |          13644.00  <br> `  -18.64%`  | [XeggeX Telegram](https://x.com/xeggex/status/1886347642281574564) hack                                                | 
+|2025 02 28  <br>  |      0.0005 00 |  30 500 000.0000 0000         |          15250.00  <br> `   +1.29%`  | [L2 Web Wallet](https://ferritecoin.org/wallet_advanced) launch                                                 | 
+|2025 02 22  <br>  |      0.0005 00 |  30 110 700.0000 0000         |          15055.35  <br> `   +3.83%`  | First halving                                                 | 
+|2025 02 14  <br>  |      0.0005 00 |  29 000 000.0000 0000         |          14500.00  <br> `   +6.27%`  |                                                  | 
+|2025 02 07  <br>  |      0.0004 88 |  28 000 000.0000 0000         |          13644.00  <br> `  -18.64%`  | [XeggeX Telegram](https://x.com/xeggex/status/1886347642281574564) hack                                                | 
 |2025 01 28  <br>  |      0.0006 22 |  27 000 000.0000 0000         |          16794.00  <br> `  -36.36%`  |                                                  | 
 |2025 01 19  <br>  |      0.0010 15 |  26 000 000.0000 0000         |          26390.00  <br> `  -47.27%`  | Ferrite Classic launch                                                | 
 |2025 01 11  <br>  |      0.0020 02 |  25 000 000.0000 0000         |          50050.00  <br> ` +107.92%`  | FEC DGW hardfork at height 250000 active                                                | 
