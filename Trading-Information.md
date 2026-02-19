@@ -1,8 +1,8 @@
 ## Exchange list  
-Volume-weighted price: $0.000227
+Volume-weighted price: $0.000105
 | Exchange | Trading pairs | Networks/Bridge support | Listing date |
 |--|----|---|---|
-|<a href="https://xeggex.com/asset/FEC"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/xeggex.png"></a> <a href="https://xeggex.com/asset/FEC" target="_blank"><br><b>XeggeX</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-ltc.png">](https://xeggex.com/market/FEC_LTC)<a href="https://xeggex.com/market/FEC_LTC" target="_blank"><b>FEC/LTC</b></a> [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://xeggex.com/market/FEC_USDT)<a href="https://xeggex.com/market/FEC_USDT" target="_blank"><b>FEC/USDT</b></a> | <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/wfec-bep20.png"></a> | 2023 03 18 |
+|<a href="https://anonex.io/asset/FEC"><img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/anonex.png"></a> <a href="https://anonex.io/asset/FEC" target="_blank"><br><b>AnonEx</b></a> | [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-ltc.png">](https://anonex.io/market/FEC_LTC)<a href="https://anonex.io/market/FEC_LTC" target="_blank"><b>FEC/LTC</b></a> [<img width=64 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec-usdt.png">](https://anonex.io/market/FEC_USDT)<a href="https://anonex.io/market/FEC_USDT" target="_blank"><b>FEC/USDT</b></a> | <img width=48 src="https://github.com/koh-gt/koh-gt/blob/main/img/fec.png"></a> | 2026 02 19 |
 
 | OTC | Trading pairs |
 |-----|---------------|
@@ -48,19 +48,40 @@ This is a list of contributors known by their usernames.
 
 $$\text{Graph of } \text{FEC/USDT} \text{ against Time}$$
 
-![20250308](https://github.com/user-attachments/assets/07119e71-499f-42d1-9dce-ff4d9a816189)
+<img width="3440" alt="ferrite202507" src="https://github.com/user-attachments/assets/bdfe087e-3211-4afb-9743-2909cbbb10d2" />
 
-$$\text{Last Updated: 8 Mar 2025}$$
+$$\text{Last Updated: 27 Jun 2025}$$
 <br>
 <br>
 
 ### Past price updates (average bid)  
 |YYYY MM DD        |   FEC / USDT   |    Circulating Supply (FEC)   |  Market Cap (USD)  <br>  Change   | Events                                 |
 |------------------|----------------|-------------------------------|-----------------------------------|----------------------------------------|
+|2026 02 19  <br>  |      0.0001 05 |  49 040 675.0000 0000         |           5149.27  <br> ` +110.17%`  | FEC listed on [AnonEx](https://anonex.io/market/FEC_USDT)              |
+|2026 01 20  <br>  |      0.0000 50 |  48 000 000.0000 0000         |           2450.00  <br> `   +2.08%`  |               |
+|2025 12 20  <br>  |      0.0000 50 |  47 000 000.0000 0000         |           2400.00  <br> `   +2.13%`  |               |
+|2025 11 20  <br>  |      0.0000 50 |  46 000 000.0000 0000         |           2350.00  <br> `   +2.17%`  | 3rd year anniversary 20261122, [Ferrite Multiwallet](https://ferritecoin.org/multiwallet) launch         |
+|2025 10 24  <br>  |      0.0000 50 |  45 166 050.0000 0000         |           2300.00  <br> `   +2.22%`  | Second halving at height 602214       |
+|2025 10 22  <br>  |      0.0000 50 |  45 000 000.0000 0000         |           2250.00  <br> `   +2.27%`  |               |
+|2025 10 05  <br>  |      0.0000 50 |  44 000 000.0000 0000         |           2200.00  <br> `   +2.33%`  |               |
+|2025 09 18  <br>  |      0.0000 50 |  43 000 000.0000 0000         |           2150.00  <br> `   +2.38%`  |               |
+|2025 09 02  <br>  |      0.0000 50 |  42 000 000.0000 0000         |           2100.00  <br> `   +2.44%`  |               |
+|2025 08 18  <br>  |      0.0000 50 |  41 000 000.0000 0000         |           2050.00  <br> `   +2.50%`  |               |
+|2025 07 31  <br>  |      0.0000 50 |  40 000 000.0000 0000         |           2000.00  <br> `   +2.56%`  |               |
+|2025 07 16  <br>  |      0.0000 50 |  39 000 000.0000 0000         |           1950.00  <br> `   +2.63%`  |               |
+|2025 07 02  <br>  |      0.0000 50 |  38 000 000.0000 0000         |           1900.00  <br> `  -42.67%`  | Last known OTC price at ~0.00005          |
+|2025 06 27  <br>  |      0.0000 88 |  37 662 400.0000 0000         |           3314.29  <br> `   +1.44%`  | XeggeX exit scam                |
+|2025 06 25  <br>  |      0.0000 87 |  37 555 350.0000 0000         |           3267.32  <br> `   -4.02%`  | FEC Taproot enabled at height 450000      |
+|2025 06 19  <br>  |      0.0000 92 |  37 000 000.0000 0000         |           3404.00  <br> `  -11.63%`  |                 |
+|2025 05 31  <br>  |      0.0001 07 |  36 000 000.0000 0000         |           3852.00  <br> `  -13.34%`  |                 |
+|2025 05 15  <br>  |      0.0001 27 |  35 000 000.0000 0000         |           4445.00  <br> `  -13.99%`  |                 |
+|2025 04 27  <br>  |      0.0001 52 |  34 000 000.0000 0000         |           5168.00  <br> `   -6.22%`  |                 |
+|2025 04 11  <br>  |      0.0001 67 |  33 000 000.0000 0000         |           5511.00  <br> `  +14.81%`  | Multiwallet listing presale             |
+|2025 03 24  <br>  |      0.0001 50 |  32 000 000.0000 0000         |           4800.00  <br> `  -31.79%`  |                 |
 |2025 03 08  <br>  |      0.0002 27 |  31 000 000.0000 0000         |           7037.00  <br> `  -53.86%`  | XeggeX FEC trading reopens               |
 |2025 02 28  <br>  |      0.0005 00 |  30 500 000.0000 0000         |          15250.00  <br> `   +1.29%`  | [L2 Web Wallet](https://ferritecoin.org/wallet_advanced) launch                                                 | 
-|2025 02 22  <br>  |      0.0005 00 |  30 110 700.0000 0000         |          15055.35  <br> `   +3.83%`  | First halving                                                 | 
-|2025 02 14  <br>  |      0.0005 00 |  29 000 000.0000 0000         |          14500.00  <br> `   +6.27%`  |                                                  | 
+|2025 02 22  <br>  |      0.0005 00 |  30 110 700.0000 0000         |          15055.35  <br> `   +3.83%`  | First halving at height 301107                                                | 
+|2025 02 14  <br>  |      0.0005 00 |  29 000 000.0000 0000         |          14500.00  <br> `   +6.27%`  | Last known OTC price at 0.0005                                                 | 
 |2025 02 07  <br>  |      0.0004 88 |  28 000 000.0000 0000         |          13644.00  <br> `  -18.64%`  | [XeggeX Telegram](https://x.com/xeggex/status/1886347642281574564) hack                                                | 
 |2025 01 28  <br>  |      0.0006 22 |  27 000 000.0000 0000         |          16794.00  <br> `  -36.36%`  |                                                  | 
 |2025 01 19  <br>  |      0.0010 15 |  26 000 000.0000 0000         |          26390.00  <br> `  -47.27%`  | Ferrite Classic launch                                                | 
@@ -88,7 +109,7 @@ $$\text{Last Updated: 8 Mar 2025}$$
 |2023 05 20  <br>  |      0.0011 80 |  14 338 200.0000 0000         |          16919.08  <br> `  -53.29%`  | FEC added to CoinMarketLeague                                       |
 |2023 05 05  <br>  |      0.0026 50 |  13 668 600.0000 0000         |          36221.79  <br> `  -10.68%`  | wFEC-BEP20 listed on XeggeX                                       |
 |2023 04 28  <br>  |      0.0030 30 |  13 370 000.0000 0000         |          40551.10  <br> `  -46.73%`  | FEC added to Coincodex <br> wFEC launch BEP-20 and ARB-20 deployed                                     |
-|2023 04 21  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> `  -62.25%`  | FEC added to LiveCoinWatch                                      |
+|2023 04 21  <br>  |      0.0057 70 |  13 180 500.0000 0000         |          76051.49  <br> `  -62.25%`  | FEC added to LiveCoinWatch                               |
 |2023 04 16  <br>  |      0.0154 17 |  13 069 100.0000 0000         |         201486.32  <br> `+1956.26%`  |                                        |
 |2023 04 14  <br>  |      0.0007 64 |  12 825 500.0000 0000         |           9798.68  <br> ` +182.72%`  | Ferrite Core v3 update                                 |
 |2023 04 09  <br>  |      0.0002 74 |  12 649 200.0000 0000         |           3465.88  <br> `  +75.71%`  | FEC DGW hardfork planned at h250000                                        |
@@ -98,8 +119,8 @@ $$\text{Last Updated: 8 Mar 2025}$$
 |2023 03 12  <br>  |      0.0002 10 |  11 206 200.0000 0000         |           2353.30  <br> `  +70.57%`  |                                         |
 |2023 03 04  <br>  |      0.0001 35 |  10 219 800.0000 0000         |           1379.67  <br> `   -5.81%`  |                                         |
 |2023 02 27  <br>  |      0.0001 50 |   9 764 600.0000 0000         |           1464.79  <br> `  -36.24%`  |                                        |
-|2023 02 22  <br>  |      0.0002 50 |   9 188 900.0000 0000         |           2297.23  <br> `  +52.59%`  | FEC added to Coinpaprika                                       |
-|2023 02 14  <br>  |      0.0001 80 |   8 363 600.0000 0000         |           1505.45  <br> `  -55.56%`  | FerriteCore v2 build update                                       |
+|2023 02 22  <br>  |      0.0002 50 |   9 188 900.0000 0000         |           2297.23  <br> `  +52.59%`  | FEC added to Coinpaprika                |
+|2023 02 14  <br>  |      0.0001 80 |   8 363 600.0000 0000         |           1505.45  <br> `  -55.56%`  | FerriteCore v2 build update           |
 |2023 02 11  <br>  |      0.0004 20 |   8 065 900.0000 0000         |           3387.68  <br> `  -14.50%`  |                                        |
 |2023 02 08  <br>  |      0.0005 10 |   7 769 100.0000 0000         |           3962.24  <br> `  -23.56%`  | SnowflakeX exit scam                  |
 |2023 02 02  <br>  |      0.0007 20 |   7 198 900.0000 0000         |           5183.21  <br> `  +90.91%`  |                                        |
